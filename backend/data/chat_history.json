@@ -1,0 +1,98 @@
+[
+  {
+    "user_id": "guest",
+    "message": "Why did my payment fail?",
+    "response": "Payments may fail due to insufficient balance, incorrect card details, or network issues.",
+    "timestamp": "2026-03-26T05:53:07.863769+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "How long does a transfer take?",
+    "response": "Most transfers complete within 5 to 10 minutes depending on the route.",
+    "timestamp": "2026-03-26T05:54:48.730965+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Why did my payment fail?",
+    "response": "Payments may fail due to insufficient balance, incorrect card details, or network issues.",
+    "timestamp": "2026-03-26T05:55:36.675454+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Find ATM near me",
+    "response": "Standard accounts can send up to $10,000 per day to Qatar. Higher limits require KYC Level 2.",
+    "timestamp": "2026-03-26T06:00:37.713723+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Transaction history",
+    "response": "Fees for Nigeria vary. Blockchain is cheapest (avg $2), while SWIFT can be around $24.",
+    "timestamp": "2026-03-26T06:00:45.084290+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Balance checking",
+    "response": "Standard accounts can send up to $10,000 per day to Qatar. Higher limits require KYC Level 2.",
+    "timestamp": "2026-03-26T06:00:59.058256+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "What are the fees?",
+    "response": "Fees for Nigeria vary. Blockchain is cheapest (avg $2), while SWIFT can be around $24.",
+    "timestamp": "2026-03-26T06:16:30.476437+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Transaction history",
+    "response": "Fees for Nigeria vary. Blockchain is cheapest (avg $2), while SWIFT can be around $24.",
+    "timestamp": "2026-03-26T06:16:37.270647+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Cancel transfer",
+    "response": "Transfers can be cancelled before processing begins.",
+    "timestamp": "2026-03-26T06:22:09.054422+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Track transfer",
+    "response": "You can track your transfer in the transaction history section.",
+    "timestamp": "2026-03-26T06:22:15.476735+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Balance checking",
+    "response": "Standard accounts can send up to $10,000 per day to Qatar. Higher limits require KYC Level 2.",
+    "timestamp": "2026-03-26T06:24:43.200488+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Transaction history",
+    "response": "Fees for Nigeria vary. Blockchain is cheapest (avg $2), while SWIFT can be around $24.",
+    "timestamp": "2026-03-26T06:24:49.948637+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Find ATM near me",
+    "response": "Standard accounts can send up to $10,000 per day to Qatar. Higher limits require KYC Level 2.",
+    "timestamp": "2026-03-26T06:24:53.302684+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Cancel transfer",
+    "response": "Transfers can be cancelled before processing begins.",
+    "timestamp": "2026-03-26T06:24:56.477210+00:00"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "message": "Refund status",
+    "response": "You can track your transfer in the transaction history section.",
+    "timestamp": "2026-03-26T06:25:01.013909+00:00"
+  },
+  {
+    "user_id": "guest",
+    "message": "Balance checking",
+    "response": "Standard accounts can send up to $10,000 per day to Qatar. Higher limits require KYC Level 2.",
+    "timestamp": "2026-03-26T09:25:02.681327+00:00"
+  }
+]

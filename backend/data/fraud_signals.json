@@ -1,0 +1,1802 @@
+[
+  {
+    "transaction_id": "TX-EE1250544E",
+    "sender_country": "UK",
+    "receiver_country": "India",
+    "amount": 17874.2,
+    "risk_score": 0.94,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-57EB0BC244",
+    "sender_country": "Pakistan",
+    "receiver_country": "Singapore",
+    "amount": 6048.9,
+    "risk_score": 0.79,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-F6EE37A1A6",
+    "sender_country": "USA",
+    "receiver_country": "Qatar",
+    "amount": 20031.11,
+    "risk_score": 0.83,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-24C499B782",
+    "sender_country": "Vietnam",
+    "receiver_country": "Saudi Arabia",
+    "amount": 7233.96,
+    "risk_score": 0.9,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-DF3F354677",
+    "sender_country": "Pakistan",
+    "receiver_country": "Saudi Arabia",
+    "amount": 20928.76,
+    "risk_score": 0.72,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-2C14B615BD",
+    "sender_country": "Germany",
+    "receiver_country": "India",
+    "amount": 19378.87,
+    "risk_score": 0.83,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-72605503A5",
+    "sender_country": "Australia",
+    "receiver_country": "UK",
+    "amount": 6373.67,
+    "risk_score": 0.42,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-2F77A39104",
+    "sender_country": "Philippines",
+    "receiver_country": "Mexico",
+    "amount": 2136.98,
+    "risk_score": 0.73,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-B009C4CA13",
+    "sender_country": "Indonesia",
+    "receiver_country": "Vietnam",
+    "amount": 9303.15,
+    "risk_score": 0.81,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-009DAA1FE4",
+    "sender_country": "UAE",
+    "receiver_country": "Pakistan",
+    "amount": 9329.21,
+    "risk_score": 0.41,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-B0F2710D5E",
+    "sender_country": "Vietnam",
+    "receiver_country": "Germany",
+    "amount": 17808.77,
+    "risk_score": 0.47,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-93D03A94BD",
+    "sender_country": "Singapore",
+    "receiver_country": "Indonesia",
+    "amount": 17378.78,
+    "risk_score": 0.65,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-D5E9A1E76D",
+    "sender_country": "Australia",
+    "receiver_country": "Bangladesh",
+    "amount": 19461.73,
+    "risk_score": 0.26,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-50960DEEC8",
+    "sender_country": "India",
+    "receiver_country": "Qatar",
+    "amount": 21113.3,
+    "risk_score": 0.97,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-28E66221D9",
+    "sender_country": "India",
+    "receiver_country": "Bangladesh",
+    "amount": 5314.11,
+    "risk_score": 0.56,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-C559FBE29F",
+    "sender_country": "Singapore",
+    "receiver_country": "Kenya",
+    "amount": 22596.0,
+    "risk_score": 0.1,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-27A8F83D1C",
+    "sender_country": "UK",
+    "receiver_country": "Qatar",
+    "amount": 5165.25,
+    "risk_score": 0.45,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-A8353F2A38",
+    "sender_country": "Nigeria",
+    "receiver_country": "Canada",
+    "amount": 2165.54,
+    "risk_score": 0.81,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-306B5A0EF9",
+    "sender_country": "Kenya",
+    "receiver_country": "Qatar",
+    "amount": 12102.75,
+    "risk_score": 0.53,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-2784D11130",
+    "sender_country": "India",
+    "receiver_country": "USA",
+    "amount": 15157.58,
+    "risk_score": 0.77,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-5A677EBF28",
+    "sender_country": "Germany",
+    "receiver_country": "USA",
+    "amount": 14134.45,
+    "risk_score": 0.27,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-7521337378",
+    "sender_country": "Indonesia",
+    "receiver_country": "UK",
+    "amount": 706.92,
+    "risk_score": 0.77,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-2F11209392",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Singapore",
+    "amount": 12361.98,
+    "risk_score": 0.7,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-6D0AA873D3",
+    "sender_country": "Philippines",
+    "receiver_country": "Nigeria",
+    "amount": 15481.55,
+    "risk_score": 0.84,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-62ED65E8B0",
+    "sender_country": "Vietnam",
+    "receiver_country": "Kenya",
+    "amount": 823.67,
+    "risk_score": 0.94,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-086DED5960",
+    "sender_country": "UAE",
+    "receiver_country": "India",
+    "amount": 18857.28,
+    "risk_score": 0.79,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-72313BC7E4",
+    "sender_country": "Germany",
+    "receiver_country": "Vietnam",
+    "amount": 18190.96,
+    "risk_score": 0.95,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-F68ADC010F",
+    "sender_country": "Singapore",
+    "receiver_country": "India",
+    "amount": 23264.15,
+    "risk_score": 0.75,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-51C0E681DC",
+    "sender_country": "Australia",
+    "receiver_country": "Saudi Arabia",
+    "amount": 21362.39,
+    "risk_score": 0.7,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-619AFE34C0",
+    "sender_country": "UK",
+    "receiver_country": "Qatar",
+    "amount": 2603.66,
+    "risk_score": 0.48,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-4D5DE0D5F2",
+    "sender_country": "Mexico",
+    "receiver_country": "UAE",
+    "amount": 14421.5,
+    "risk_score": 0.52,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-A921534DDB",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Saudi Arabia",
+    "amount": 2671.67,
+    "risk_score": 0.78,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-B0360C2ADD",
+    "sender_country": "USA",
+    "receiver_country": "Pakistan",
+    "amount": 14801.13,
+    "risk_score": 0.61,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-EAAF209744",
+    "sender_country": "Singapore",
+    "receiver_country": "India",
+    "amount": 18425.39,
+    "risk_score": 0.16,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-18FF6F7E94",
+    "sender_country": "UK",
+    "receiver_country": "Kenya",
+    "amount": 7397.85,
+    "risk_score": 0.37,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-291398F4F7",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "India",
+    "amount": 5471.61,
+    "risk_score": 0.29,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-84EC5347AC",
+    "sender_country": "Singapore",
+    "receiver_country": "Nigeria",
+    "amount": 19334.76,
+    "risk_score": 0.51,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-99601EC4AF",
+    "sender_country": "Qatar",
+    "receiver_country": "Indonesia",
+    "amount": 22512.8,
+    "risk_score": 0.49,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-BADA92B120",
+    "sender_country": "Vietnam",
+    "receiver_country": "Canada",
+    "amount": 21406.06,
+    "risk_score": 0.48,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-6B3EDF02B1",
+    "sender_country": "Vietnam",
+    "receiver_country": "Nigeria",
+    "amount": 20508.96,
+    "risk_score": 0.35,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-98E1894CDA",
+    "sender_country": "Vietnam",
+    "receiver_country": "Vietnam",
+    "amount": 10753.05,
+    "risk_score": 0.73,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-552A9ADC91",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Indonesia",
+    "amount": 4954.77,
+    "risk_score": 0.69,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-1881D366A3",
+    "sender_country": "Qatar",
+    "receiver_country": "UK",
+    "amount": 17829.56,
+    "risk_score": 0.84,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-A1ECB018CC",
+    "sender_country": "Vietnam",
+    "receiver_country": "Mexico",
+    "amount": 23986.2,
+    "risk_score": 0.92,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-D6F12D72FE",
+    "sender_country": "Philippines",
+    "receiver_country": "Mexico",
+    "amount": 12483.07,
+    "risk_score": 0.51,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-5E9DC27376",
+    "sender_country": "Bangladesh",
+    "receiver_country": "Nigeria",
+    "amount": 9939.86,
+    "risk_score": 0.24,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-3736A36CBA",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Bangladesh",
+    "amount": 17954.09,
+    "risk_score": 0.46,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-ABA0854812",
+    "sender_country": "Qatar",
+    "receiver_country": "Canada",
+    "amount": 1995.7,
+    "risk_score": 0.19,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-85AB3BB72F",
+    "sender_country": "Kenya",
+    "receiver_country": "Saudi Arabia",
+    "amount": 5132.29,
+    "risk_score": 0.21,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-F554BF86AC",
+    "sender_country": "UAE",
+    "receiver_country": "Canada",
+    "amount": 11182.71,
+    "risk_score": 0.64,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-6617C23457",
+    "sender_country": "UAE",
+    "receiver_country": "Pakistan",
+    "amount": 13994.36,
+    "risk_score": 0.27,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-9B61A03A26",
+    "sender_country": "Australia",
+    "receiver_country": "USA",
+    "amount": 21452.24,
+    "risk_score": 0.72,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-912EAD78F3",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Pakistan",
+    "amount": 20066.8,
+    "risk_score": 0.42,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-6B6CAC678E",
+    "sender_country": "Mexico",
+    "receiver_country": "UK",
+    "amount": 20966.56,
+    "risk_score": 0.17,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-3171000351",
+    "sender_country": "Kenya",
+    "receiver_country": "Nigeria",
+    "amount": 11267.95,
+    "risk_score": 0.37,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-AD4326EC49",
+    "sender_country": "Nigeria",
+    "receiver_country": "Saudi Arabia",
+    "amount": 10746.7,
+    "risk_score": 0.59,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-B0A8E448FC",
+    "sender_country": "Canada",
+    "receiver_country": "Singapore",
+    "amount": 24094.69,
+    "risk_score": 0.65,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-83768F0F72",
+    "sender_country": "UK",
+    "receiver_country": "UAE",
+    "amount": 5860.56,
+    "risk_score": 0.55,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-C1BB6C99C2",
+    "sender_country": "Kenya",
+    "receiver_country": "Vietnam",
+    "amount": 831.76,
+    "risk_score": 0.53,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-BB7968E9C7",
+    "sender_country": "Nigeria",
+    "receiver_country": "Kenya",
+    "amount": 16509.32,
+    "risk_score": 0.8,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-837CC97127",
+    "sender_country": "Germany",
+    "receiver_country": "Saudi Arabia",
+    "amount": 8856.14,
+    "risk_score": 0.71,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-15CD05A5B2",
+    "sender_country": "Bangladesh",
+    "receiver_country": "UK",
+    "amount": 12891.48,
+    "risk_score": 0.39,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-369F612619",
+    "sender_country": "UK",
+    "receiver_country": "India",
+    "amount": 22019.21,
+    "risk_score": 0.43,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-11F084E9D8",
+    "sender_country": "Nigeria",
+    "receiver_country": "Nigeria",
+    "amount": 22662.38,
+    "risk_score": 0.81,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-1B4C725F16",
+    "sender_country": "Australia",
+    "receiver_country": "Mexico",
+    "amount": 22645.64,
+    "risk_score": 0.82,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-C26592A6FC",
+    "sender_country": "UAE",
+    "receiver_country": "UAE",
+    "amount": 19515.24,
+    "risk_score": 0.21,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-F41BE93D15",
+    "sender_country": "UAE",
+    "receiver_country": "Philippines",
+    "amount": 4275.48,
+    "risk_score": 0.71,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-85DA5EF2C6",
+    "sender_country": "Bangladesh",
+    "receiver_country": "Singapore",
+    "amount": 12396.09,
+    "risk_score": 0.98,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-1C104C1D3F",
+    "sender_country": "Bangladesh",
+    "receiver_country": "Indonesia",
+    "amount": 287.51,
+    "risk_score": 0.91,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-4AD6CD0F93",
+    "sender_country": "Qatar",
+    "receiver_country": "Pakistan",
+    "amount": 6863.22,
+    "risk_score": 0.12,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-CF2ACEF282",
+    "sender_country": "Singapore",
+    "receiver_country": "Germany",
+    "amount": 19380.66,
+    "risk_score": 0.49,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-D309DC0807",
+    "sender_country": "Germany",
+    "receiver_country": "Vietnam",
+    "amount": 6608.88,
+    "risk_score": 0.38,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-92D9491E14",
+    "sender_country": "Kenya",
+    "receiver_country": "Mexico",
+    "amount": 12873.85,
+    "risk_score": 0.53,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-A9AEEF5493",
+    "sender_country": "Nigeria",
+    "receiver_country": "Pakistan",
+    "amount": 23156.46,
+    "risk_score": 0.91,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-9B40A86D1F",
+    "sender_country": "India",
+    "receiver_country": "UK",
+    "amount": 22991.17,
+    "risk_score": 0.37,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-CE68BD7DC2",
+    "sender_country": "UK",
+    "receiver_country": "India",
+    "amount": 24367.34,
+    "risk_score": 0.97,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-B0641810B1",
+    "sender_country": "USA",
+    "receiver_country": "Mexico",
+    "amount": 705.15,
+    "risk_score": 0.45,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-979F33D113",
+    "sender_country": "Pakistan",
+    "receiver_country": "Qatar",
+    "amount": 22018.48,
+    "risk_score": 0.13,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-6560900B9D",
+    "sender_country": "Germany",
+    "receiver_country": "Mexico",
+    "amount": 24346.01,
+    "risk_score": 0.97,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-27877C78FB",
+    "sender_country": "Kenya",
+    "receiver_country": "Nigeria",
+    "amount": 9199.09,
+    "risk_score": 0.7,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-FB9C358A40",
+    "sender_country": "Germany",
+    "receiver_country": "USA",
+    "amount": 22194.19,
+    "risk_score": 0.22,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-AF3E5E51A9",
+    "sender_country": "Bangladesh",
+    "receiver_country": "Philippines",
+    "amount": 15368.95,
+    "risk_score": 0.37,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-27CC6DAC51",
+    "sender_country": "Nigeria",
+    "receiver_country": "Germany",
+    "amount": 24828.78,
+    "risk_score": 0.28,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-FC93277C43",
+    "sender_country": "USA",
+    "receiver_country": "Nigeria",
+    "amount": 11825.41,
+    "risk_score": 0.34,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-BFF966858F",
+    "sender_country": "Philippines",
+    "receiver_country": "Australia",
+    "amount": 12099.0,
+    "risk_score": 0.31,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-2A298E4447",
+    "sender_country": "Vietnam",
+    "receiver_country": "UK",
+    "amount": 4931.73,
+    "risk_score": 0.12,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-296AA6152D",
+    "sender_country": "Singapore",
+    "receiver_country": "Kenya",
+    "amount": 21087.75,
+    "risk_score": 0.64,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-2DCD2B1E56",
+    "sender_country": "Qatar",
+    "receiver_country": "UK",
+    "amount": 11342.45,
+    "risk_score": 0.38,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-EF14A84AC0",
+    "sender_country": "Qatar",
+    "receiver_country": "Kenya",
+    "amount": 13145.07,
+    "risk_score": 0.94,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-9CC9DB1B1B",
+    "sender_country": "Mexico",
+    "receiver_country": "Saudi Arabia",
+    "amount": 10450.69,
+    "risk_score": 0.44,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-25D2101D94",
+    "sender_country": "Mexico",
+    "receiver_country": "Pakistan",
+    "amount": 12194.09,
+    "risk_score": 0.4,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-AB183A9921",
+    "sender_country": "Indonesia",
+    "receiver_country": "India",
+    "amount": 23916.51,
+    "risk_score": 0.39,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-81DECD589D",
+    "sender_country": "Nigeria",
+    "receiver_country": "UAE",
+    "amount": 20322.07,
+    "risk_score": 0.63,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-F9DD9EBE45",
+    "sender_country": "Nigeria",
+    "receiver_country": "UK",
+    "amount": 9774.36,
+    "risk_score": 0.86,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-00DDD3A71D",
+    "sender_country": "Australia",
+    "receiver_country": "USA",
+    "amount": 20166.89,
+    "risk_score": 0.54,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-C44E721E1F",
+    "sender_country": "Bangladesh",
+    "receiver_country": "Kenya",
+    "amount": 8429.76,
+    "risk_score": 0.77,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-E03C5CBF80",
+    "sender_country": "Vietnam",
+    "receiver_country": "UAE",
+    "amount": 4423.98,
+    "risk_score": 0.41,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-879DC666AB",
+    "sender_country": "Kenya",
+    "receiver_country": "Saudi Arabia",
+    "amount": 21061.17,
+    "risk_score": 0.49,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-CA7D844987",
+    "sender_country": "Qatar",
+    "receiver_country": "Bangladesh",
+    "amount": 24128.54,
+    "risk_score": 0.11,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-EE9C5A8A0C",
+    "sender_country": "Qatar",
+    "receiver_country": "India",
+    "amount": 1817.51,
+    "risk_score": 0.96,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-94BB24290D",
+    "sender_country": "Singapore",
+    "receiver_country": "Saudi Arabia",
+    "amount": 10303.87,
+    "risk_score": 0.46,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-A3D13E6547",
+    "sender_country": "Singapore",
+    "receiver_country": "Indonesia",
+    "amount": 23763.87,
+    "risk_score": 0.94,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-5AB2D0E879",
+    "sender_country": "Germany",
+    "receiver_country": "Pakistan",
+    "amount": 16772.01,
+    "risk_score": 0.74,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-D5601B43C9",
+    "sender_country": "UK",
+    "receiver_country": "Singapore",
+    "amount": 6311.96,
+    "risk_score": 0.63,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-F51A3B2E86",
+    "sender_country": "Qatar",
+    "receiver_country": "Australia",
+    "amount": 9949.03,
+    "risk_score": 0.43,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-F4161EADA6",
+    "sender_country": "Vietnam",
+    "receiver_country": "Philippines",
+    "amount": 3452.37,
+    "risk_score": 0.89,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-1F55765B5A",
+    "sender_country": "Bangladesh",
+    "receiver_country": "Vietnam",
+    "amount": 6345.53,
+    "risk_score": 0.17,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-97E8B58A7B",
+    "sender_country": "Kenya",
+    "receiver_country": "USA",
+    "amount": 4949.34,
+    "risk_score": 0.12,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-51AAB95863",
+    "sender_country": "USA",
+    "receiver_country": "Germany",
+    "amount": 9265.44,
+    "risk_score": 0.41,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-164A5CC93B",
+    "sender_country": "Germany",
+    "receiver_country": "Saudi Arabia",
+    "amount": 21887.79,
+    "risk_score": 0.67,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-318504B5FD",
+    "sender_country": "Bangladesh",
+    "receiver_country": "UAE",
+    "amount": 21467.49,
+    "risk_score": 0.54,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-C820209E53",
+    "sender_country": "Singapore",
+    "receiver_country": "UK",
+    "amount": 13500.41,
+    "risk_score": 0.43,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-04C9F6B90C",
+    "sender_country": "Nigeria",
+    "receiver_country": "Australia",
+    "amount": 3612.26,
+    "risk_score": 0.95,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-4DCDFAA26F",
+    "sender_country": "Nigeria",
+    "receiver_country": "Singapore",
+    "amount": 7389.1,
+    "risk_score": 0.11,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-E7863B1B4D",
+    "sender_country": "UAE",
+    "receiver_country": "UAE",
+    "amount": 19834.73,
+    "risk_score": 0.42,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-17311569E9",
+    "sender_country": "Nigeria",
+    "receiver_country": "Singapore",
+    "amount": 13589.25,
+    "risk_score": 0.82,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-79EC266F26",
+    "sender_country": "Indonesia",
+    "receiver_country": "Kenya",
+    "amount": 13293.29,
+    "risk_score": 0.32,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-4C5742BF01",
+    "sender_country": "Indonesia",
+    "receiver_country": "Saudi Arabia",
+    "amount": 12783.73,
+    "risk_score": 0.42,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-BD66E336EE",
+    "sender_country": "UAE",
+    "receiver_country": "Canada",
+    "amount": 17974.28,
+    "risk_score": 0.16,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-0451635F63",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Philippines",
+    "amount": 23561.31,
+    "risk_score": 0.79,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-B1A3A9A871",
+    "sender_country": "USA",
+    "receiver_country": "Australia",
+    "amount": 5902.26,
+    "risk_score": 0.32,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-8543D98AD5",
+    "sender_country": "Kenya",
+    "receiver_country": "Pakistan",
+    "amount": 24703.19,
+    "risk_score": 0.6,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-BB727E085F",
+    "sender_country": "Philippines",
+    "receiver_country": "Saudi Arabia",
+    "amount": 23238.12,
+    "risk_score": 0.33,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-74E6E7109F",
+    "sender_country": "Australia",
+    "receiver_country": "Canada",
+    "amount": 6147.89,
+    "risk_score": 0.59,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-A626E0B8A4",
+    "sender_country": "UK",
+    "receiver_country": "Vietnam",
+    "amount": 8332.18,
+    "risk_score": 0.9,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-E2A0910161",
+    "sender_country": "India",
+    "receiver_country": "Saudi Arabia",
+    "amount": 15472.63,
+    "risk_score": 0.33,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-0BD3069E09",
+    "sender_country": "Canada",
+    "receiver_country": "USA",
+    "amount": 23588.11,
+    "risk_score": 0.85,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-69FC3C9B90",
+    "sender_country": "Nigeria",
+    "receiver_country": "Singapore",
+    "amount": 1740.65,
+    "risk_score": 0.54,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-7D23E3E813",
+    "sender_country": "Bangladesh",
+    "receiver_country": "UAE",
+    "amount": 4995.23,
+    "risk_score": 0.11,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-5C20801B5E",
+    "sender_country": "Germany",
+    "receiver_country": "Canada",
+    "amount": 12604.18,
+    "risk_score": 0.46,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-CA2BDA808D",
+    "sender_country": "UAE",
+    "receiver_country": "Indonesia",
+    "amount": 4516.04,
+    "risk_score": 0.17,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-71A4D4539E",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Philippines",
+    "amount": 17070.66,
+    "risk_score": 0.85,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-C3A2E10AD7",
+    "sender_country": "UK",
+    "receiver_country": "Kenya",
+    "amount": 12635.06,
+    "risk_score": 0.71,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-3B8A5F536A",
+    "sender_country": "Vietnam",
+    "receiver_country": "USA",
+    "amount": 13018.7,
+    "risk_score": 0.1,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-9F19A4A74F",
+    "sender_country": "Germany",
+    "receiver_country": "Saudi Arabia",
+    "amount": 7072.11,
+    "risk_score": 0.94,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-23CDBEAB60",
+    "sender_country": "Philippines",
+    "receiver_country": "Australia",
+    "amount": 11956.85,
+    "risk_score": 0.77,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-5E00455D3F",
+    "sender_country": "Bangladesh",
+    "receiver_country": "Australia",
+    "amount": 4907.41,
+    "risk_score": 0.43,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-7C0B12B88D",
+    "sender_country": "UK",
+    "receiver_country": "Philippines",
+    "amount": 5398.95,
+    "risk_score": 0.49,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-B9866590AD",
+    "sender_country": "UK",
+    "receiver_country": "Pakistan",
+    "amount": 24104.55,
+    "risk_score": 0.94,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-54D7A9F403",
+    "sender_country": "UK",
+    "receiver_country": "Nigeria",
+    "amount": 1907.65,
+    "risk_score": 0.54,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-858CC81D92",
+    "sender_country": "Bangladesh",
+    "receiver_country": "India",
+    "amount": 19552.39,
+    "risk_score": 0.89,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-F2ED89DE7A",
+    "sender_country": "Australia",
+    "receiver_country": "Pakistan",
+    "amount": 13248.06,
+    "risk_score": 0.62,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-90786CBDDC",
+    "sender_country": "UK",
+    "receiver_country": "USA",
+    "amount": 987.4,
+    "risk_score": 0.13,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-73DA877AA9",
+    "sender_country": "Canada",
+    "receiver_country": "Singapore",
+    "amount": 22458.55,
+    "risk_score": 0.72,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-114BDE0F92",
+    "sender_country": "Australia",
+    "receiver_country": "Canada",
+    "amount": 5769.13,
+    "risk_score": 0.38,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-C762A9B7D2",
+    "sender_country": "Philippines",
+    "receiver_country": "Mexico",
+    "amount": 22619.04,
+    "risk_score": 0.9,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-0E6C409A27",
+    "sender_country": "Nigeria",
+    "receiver_country": "Mexico",
+    "amount": 22714.27,
+    "risk_score": 0.23,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-BEFF2EF154",
+    "sender_country": "Singapore",
+    "receiver_country": "Germany",
+    "amount": 14829.76,
+    "risk_score": 0.33,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-B0B2BD67C6",
+    "sender_country": "Singapore",
+    "receiver_country": "Philippines",
+    "amount": 18893.0,
+    "risk_score": 0.58,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-74E1C7B3CC",
+    "sender_country": "Kenya",
+    "receiver_country": "Canada",
+    "amount": 5287.06,
+    "risk_score": 0.33,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-F3F15EE3DF",
+    "sender_country": "Kenya",
+    "receiver_country": "India",
+    "amount": 5366.18,
+    "risk_score": 0.64,
+    "suspicious_pattern": "Multiple destination accounts",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-52E45C29DE",
+    "sender_country": "Kenya",
+    "receiver_country": "UK",
+    "amount": 16477.13,
+    "risk_score": 0.94,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-F202B4DA92",
+    "sender_country": "Vietnam",
+    "receiver_country": "Singapore",
+    "amount": 9617.14,
+    "risk_score": 0.29,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-A2ABEBCB4D",
+    "sender_country": "Germany",
+    "receiver_country": "USA",
+    "amount": 21012.11,
+    "risk_score": 0.24,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-972988201C",
+    "sender_country": "Nigeria",
+    "receiver_country": "Qatar",
+    "amount": 6987.83,
+    "risk_score": 0.14,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-89A83CBD55",
+    "sender_country": "Australia",
+    "receiver_country": "India",
+    "amount": 13950.02,
+    "risk_score": 0.43,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-6A52C57768",
+    "sender_country": "Qatar",
+    "receiver_country": "Mexico",
+    "amount": 17708.78,
+    "risk_score": 0.73,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-0948E54CD9",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "UAE",
+    "amount": 5821.86,
+    "risk_score": 0.57,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-CE06C75013",
+    "sender_country": "Philippines",
+    "receiver_country": "Kenya",
+    "amount": 18952.98,
+    "risk_score": 0.39,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-F9F7373BE7",
+    "sender_country": "Vietnam",
+    "receiver_country": "Singapore",
+    "amount": 21141.82,
+    "risk_score": 0.2,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-95A293EEBD",
+    "sender_country": "Nigeria",
+    "receiver_country": "UK",
+    "amount": 3612.2,
+    "risk_score": 0.77,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-25ACD4EBFE",
+    "sender_country": "Bangladesh",
+    "receiver_country": "Indonesia",
+    "amount": 19460.38,
+    "risk_score": 0.9,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-BE9DFC19B0",
+    "sender_country": "Australia",
+    "receiver_country": "USA",
+    "amount": 19914.05,
+    "risk_score": 0.81,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-777AF83F80",
+    "sender_country": "Philippines",
+    "receiver_country": "Indonesia",
+    "amount": 10015.01,
+    "risk_score": 0.38,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-1032A45EF2",
+    "sender_country": "Singapore",
+    "receiver_country": "Canada",
+    "amount": 6730.4,
+    "risk_score": 0.24,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-87F2F1CEAC",
+    "sender_country": "Nigeria",
+    "receiver_country": "Nigeria",
+    "amount": 959.04,
+    "risk_score": 0.98,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-4392FBACA0",
+    "sender_country": "Kenya",
+    "receiver_country": "Indonesia",
+    "amount": 16288.34,
+    "risk_score": 0.67,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-0D1A335FC1",
+    "sender_country": "Canada",
+    "receiver_country": "Kenya",
+    "amount": 1316.44,
+    "risk_score": 0.27,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-5CA3890AF9",
+    "sender_country": "Germany",
+    "receiver_country": "USA",
+    "amount": 13617.17,
+    "risk_score": 0.47,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-175D3C0E7D",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "UK",
+    "amount": 9443.99,
+    "risk_score": 0.75,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-AE82B8BDE3",
+    "sender_country": "UAE",
+    "receiver_country": "Philippines",
+    "amount": 6292.8,
+    "risk_score": 0.1,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-796F0D49CA",
+    "sender_country": "Canada",
+    "receiver_country": "Singapore",
+    "amount": 10256.15,
+    "risk_score": 0.98,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-06862C8ACF",
+    "sender_country": "Indonesia",
+    "receiver_country": "Canada",
+    "amount": 14781.31,
+    "risk_score": 0.46,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-891FF9B31C",
+    "sender_country": "Qatar",
+    "receiver_country": "Bangladesh",
+    "amount": 3980.8,
+    "risk_score": 0.8,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-83084B449A",
+    "sender_country": "Australia",
+    "receiver_country": "Pakistan",
+    "amount": 7830.69,
+    "risk_score": 0.64,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-25A0F5F029",
+    "sender_country": "Philippines",
+    "receiver_country": "USA",
+    "amount": 24689.53,
+    "risk_score": 0.15,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-6D1A539147",
+    "sender_country": "Bangladesh",
+    "receiver_country": "Canada",
+    "amount": 1932.89,
+    "risk_score": 0.81,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-593FD2254A",
+    "sender_country": "India",
+    "receiver_country": "Vietnam",
+    "amount": 552.26,
+    "risk_score": 0.24,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-C9DDE8B581",
+    "sender_country": "Nigeria",
+    "receiver_country": "Mexico",
+    "amount": 23960.46,
+    "risk_score": 0.35,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-FA8D7ABFF9",
+    "sender_country": "Canada",
+    "receiver_country": "Qatar",
+    "amount": 3298.08,
+    "risk_score": 0.52,
+    "suspicious_pattern": "Sanction list proximity",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-4339E1A15C",
+    "sender_country": "Kenya",
+    "receiver_country": "Kenya",
+    "amount": 12251.01,
+    "risk_score": 0.23,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-904E2C9D92",
+    "sender_country": "UK",
+    "receiver_country": "Canada",
+    "amount": 19131.08,
+    "risk_score": 0.4,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-524E0EC1E0",
+    "sender_country": "Canada",
+    "receiver_country": "Pakistan",
+    "amount": 18762.49,
+    "risk_score": 0.33,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-7887C8DC27",
+    "sender_country": "Australia",
+    "receiver_country": "Kenya",
+    "amount": 20504.98,
+    "risk_score": 0.27,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-FA7F237B79",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "India",
+    "amount": 6053.81,
+    "risk_score": 0.88,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-E45FE57050",
+    "sender_country": "Vietnam",
+    "receiver_country": "Nigeria",
+    "amount": 8379.88,
+    "risk_score": 0.96,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-A03803F7B2",
+    "sender_country": "Germany",
+    "receiver_country": "Canada",
+    "amount": 4130.0,
+    "risk_score": 0.29,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-2EE898F4FE",
+    "sender_country": "UAE",
+    "receiver_country": "India",
+    "amount": 11920.71,
+    "risk_score": 0.37,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-637D164798",
+    "sender_country": "Australia",
+    "receiver_country": "Nigeria",
+    "amount": 1036.19,
+    "risk_score": 0.41,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-D885A63226",
+    "sender_country": "Australia",
+    "receiver_country": "Philippines",
+    "amount": 19710.97,
+    "risk_score": 0.79,
+    "suspicious_pattern": "Structuring large amounts",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-75694D4D24",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Pakistan",
+    "amount": 1277.65,
+    "risk_score": 0.77,
+    "suspicious_pattern": "Rapid velocity burst",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-80FFE4AE18",
+    "sender_country": "Mexico",
+    "receiver_country": "UK",
+    "amount": 22261.64,
+    "risk_score": 0.62,
+    "suspicious_pattern": "IP geolocation mismatch",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-47C410CD1E",
+    "sender_country": "UK",
+    "receiver_country": "Canada",
+    "amount": 10906.41,
+    "risk_score": 0.16,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-CFBD46183E",
+    "sender_country": "Vietnam",
+    "receiver_country": "UK",
+    "amount": 20514.59,
+    "risk_score": 0.19,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-5A4C9E2FAA",
+    "sender_country": "UAE",
+    "receiver_country": "Vietnam",
+    "amount": 15468.7,
+    "risk_score": 0.34,
+    "suspicious_pattern": "Normal",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-9548727C2E",
+    "sender_country": "Vietnam",
+    "receiver_country": "Philippines",
+    "amount": 5139.33,
+    "risk_score": 0.11,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-7E4533D7A4",
+    "sender_country": "Bangladesh",
+    "receiver_country": "UAE",
+    "amount": 5683.16,
+    "risk_score": 0.57,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-24D56C88EE",
+    "sender_country": "UK",
+    "receiver_country": "USA",
+    "amount": 22718.32,
+    "risk_score": 0.76,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": true
+  },
+  {
+    "transaction_id": "TX-ECC52A72AF",
+    "sender_country": "Qatar",
+    "receiver_country": "UK",
+    "amount": 11979.44,
+    "risk_score": 0.62,
+    "suspicious_pattern": "Corridor volume anomaly",
+    "flagged": false
+  },
+  {
+    "transaction_id": "TX-C7003AC397",
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Mexico",
+    "amount": 4302.4,
+    "risk_score": 0.41,
+    "suspicious_pattern": "Normal",
+    "flagged": false
+  }
+]

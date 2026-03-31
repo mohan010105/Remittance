@@ -1,0 +1,910 @@
+[
+  {
+    "question": "Track transfer",
+    "answer": "You can track your transfer status in real-time within the 'Activity' or 'History' section by clicking on your specific transaction."
+  },
+  {
+    "question": "Cancel transfer",
+    "answer": "A transfer can only be cancelled if it hasn't been processed yet. Go to your pending transactions and select 'Cancel' if available."
+  },
+  {
+    "question": "Support countries",
+    "answer": "We support over 50 countries including India, UAE, UK, USA, Philippines, Bangladesh, and many more. Check the full list in 'New Transfer'."
+  },
+  {
+    "question": "Refund status",
+    "answer": "Refunds usually take 3-5 business days to reflect in your original payment method once the cancellation is confirmed."
+  },
+  {
+    "question": "Balance checking",
+    "answer": "You can check your wallet balance in the 'Dashboard' section or by asking me here."
+  },
+  {
+    "question": "Transaction history",
+    "answer": "Your full transaction history is available in the 'Activity' tab or 'Transaction History' page."
+  },
+  {
+    "question": "Find ATM near me",
+    "answer": "We are a digital-only platform, but you can withdraw funds to your local bank and use any local ATM."
+  },
+  {
+    "question": "Do you support PKR payouts?",
+    "answer": "Yes, we support local payouts in PKR for all supported corridors."
+  },
+  {
+    "question": "What are the fees for sending money to Nigeria?",
+    "answer": "Fees for Nigeria vary. Blockchain is cheapest (avg $2), while SWIFT can be around $24."
+  },
+  {
+    "question": "What is the maximum I can send to Qatar?",
+    "answer": "Standard accounts can send up to $10,000 per day to Qatar. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Why is my transaction to Germany pending?",
+    "answer": "Transactions to Germany may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Why is my transaction to Singapore pending?",
+    "answer": "Transactions to Singapore may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "What are the fees for sending money to Philippines?",
+    "answer": "Fees for Philippines vary. Blockchain is cheapest (avg $2), while SWIFT can be around $24."
+  },
+  {
+    "question": "Do you support INR payouts?",
+    "answer": "Yes, we support local payouts in INR for all supported corridors."
+  },
+  {
+    "question": "What is the maximum I can send to Saudi Arabia?",
+    "answer": "Standard accounts can send up to $10,000 per day to Saudi Arabia. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Is my money safe when sending to USA?",
+    "answer": "Yes, all transfers to USA are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "Can I use Mobile Wallet in Philippines?",
+    "answer": "Yes, Mobile Wallet is a supported payout method in Philippines for all our verified users."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "Why is my transaction to Germany pending?",
+    "answer": "Transactions to Germany may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Can I use Mobile Wallet in Philippines?",
+    "answer": "Yes, Mobile Wallet is a supported payout method in Philippines for all our verified users."
+  },
+  {
+    "question": "How long does a transfer take to UAE?",
+    "answer": "Transfers to UAE usually take between 2 and 36 hours depending on the route choice."
+  },
+  {
+    "question": "What is the exchange rate for PHP?",
+    "answer": "The current mid-market rate for PHP is approximately 1135.09 per USD, updated in real-time."
+  },
+  {
+    "question": "Why is my transaction to UK pending?",
+    "answer": "Transactions to UK may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "What are the fees for sending money to Saudi Arabia?",
+    "answer": "Fees for Saudi Arabia vary. Blockchain is cheapest (avg $2), while SWIFT can be around $23."
+  },
+  {
+    "question": "Why is my transaction to UK pending?",
+    "answer": "Transactions to UK may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Why is my transaction to Philippines pending?",
+    "answer": "Transactions to Philippines may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Is MJM IntelliPay available in Bangladesh?",
+    "answer": "Currently we support sending FROM Qatar, Nigeria, Canada and receiving IN Australia, Bangladesh, Qatar."
+  },
+  {
+    "question": "Can I use Bank Deposit in Saudi Arabia?",
+    "answer": "Yes, Bank Deposit is a supported payout method in Saudi Arabia for all our verified users."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "Why is my transaction to Philippines pending?",
+    "answer": "Transactions to Philippines may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "What are the fees for sending money to UK?",
+    "answer": "Fees for UK vary. Blockchain is cheapest (avg $2), while SWIFT can be around $26."
+  },
+  {
+    "question": "Do you support GBP payouts?",
+    "answer": "Yes, we support local payouts in GBP for all supported corridors."
+  },
+  {
+    "question": "What is the exchange rate for NGN?",
+    "answer": "The current mid-market rate for NGN is approximately 496.69 per USD, updated in real-time."
+  },
+  {
+    "question": "Can I use Bank Deposit in Pakistan?",
+    "answer": "Yes, Bank Deposit is a supported payout method in Pakistan for all our verified users."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "Why is my transaction to Singapore pending?",
+    "answer": "Transactions to Singapore may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "What is the maximum I can send to Qatar?",
+    "answer": "Standard accounts can send up to $10,000 per day to Qatar. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Do you support BDT payouts?",
+    "answer": "Yes, we support local payouts in BDT for all supported corridors."
+  },
+  {
+    "question": "Why is my transaction to Australia pending?",
+    "answer": "Transactions to Australia may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Can I use Mobile Wallet in Bangladesh?",
+    "answer": "Yes, Mobile Wallet is a supported payout method in Bangladesh for all our verified users."
+  },
+  {
+    "question": "Do you support BDT payouts?",
+    "answer": "Yes, we support local payouts in BDT for all supported corridors."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "How long does a transfer take to Bangladesh?",
+    "answer": "Transfers to Bangladesh usually take between 4 and 30 hours depending on the route choice."
+  },
+  {
+    "question": "Is MJM IntelliPay available in UK?",
+    "answer": "Currently we support sending FROM Canada, USA, Pakistan and receiving IN Philippines, USA, Saudi Arabia."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "Is MJM IntelliPay available in Germany?",
+    "answer": "Currently we support sending FROM USA, Germany, Pakistan and receiving IN Nigeria, Qatar, UAE."
+  },
+  {
+    "question": "What is the maximum I can send to Qatar?",
+    "answer": "Standard accounts can send up to $10,000 per day to Qatar. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Do you support SGD payouts?",
+    "answer": "Yes, we support local payouts in SGD for all supported corridors."
+  },
+  {
+    "question": "Can I use Cash Pickup in Singapore?",
+    "answer": "Yes, Cash Pickup is a supported payout method in Singapore for all our verified users."
+  },
+  {
+    "question": "How long does a transfer take to UK?",
+    "answer": "Transfers to UK usually take between 3 and 42 hours depending on the route choice."
+  },
+  {
+    "question": "Is my money safe when sending to Bangladesh?",
+    "answer": "Yes, all transfers to Bangladesh are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "What are the fees for sending money to UAE?",
+    "answer": "Fees for UAE vary. Blockchain is cheapest (avg $2), while SWIFT can be around $23."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "What are the fees for sending money to Singapore?",
+    "answer": "Fees for Singapore vary. Blockchain is cheapest (avg $5), while SWIFT can be around $24."
+  },
+  {
+    "question": "How long does a transfer take to Saudi Arabia?",
+    "answer": "Transfers to Saudi Arabia usually take between 3 and 41 hours depending on the route choice."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "Why is my transaction to Australia pending?",
+    "answer": "Transactions to Australia may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "Do you support USD payouts?",
+    "answer": "Yes, we support local payouts in USD for all supported corridors."
+  },
+  {
+    "question": "Is my money safe when sending to Singapore?",
+    "answer": "Yes, all transfers to Singapore are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "How long does a transfer take to Pakistan?",
+    "answer": "Transfers to Pakistan usually take between 3 and 44 hours depending on the route choice."
+  },
+  {
+    "question": "Do you support SGD payouts?",
+    "answer": "Yes, we support local payouts in SGD for all supported corridors."
+  },
+  {
+    "question": "What is the maximum I can send to Philippines?",
+    "answer": "Standard accounts can send up to $10,000 per day to Philippines. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "What are the fees for sending money to Pakistan?",
+    "answer": "Fees for Pakistan vary. Blockchain is cheapest (avg $4), while SWIFT can be around $25."
+  },
+  {
+    "question": "Can I use Cash Pickup in UK?",
+    "answer": "Yes, Cash Pickup is a supported payout method in UK for all our verified users."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "What are the fees for sending money to UK?",
+    "answer": "Fees for UK vary. Blockchain is cheapest (avg $4), while SWIFT can be around $30."
+  },
+  {
+    "question": "What is the exchange rate for USD?",
+    "answer": "The current mid-market rate for USD is approximately 346.94 per USD, updated in real-time."
+  },
+  {
+    "question": "Is my money safe when sending to Philippines?",
+    "answer": "Yes, all transfers to Philippines are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "Why is my transaction to UAE pending?",
+    "answer": "Transactions to UAE may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Why is my transaction to Saudi Arabia pending?",
+    "answer": "Transactions to Saudi Arabia may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Can I use Mobile Wallet in India?",
+    "answer": "Yes, Mobile Wallet is a supported payout method in India for all our verified users."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "Do you support GBP payouts?",
+    "answer": "Yes, we support local payouts in GBP for all supported corridors."
+  },
+  {
+    "question": "What are the fees for sending money to India?",
+    "answer": "Fees for India vary. Blockchain is cheapest (avg $2), while SWIFT can be around $21."
+  },
+  {
+    "question": "Why is my transaction to Bangladesh pending?",
+    "answer": "Transactions to Bangladesh may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Can I use Bank Deposit in Canada?",
+    "answer": "Yes, Bank Deposit is a supported payout method in Canada for all our verified users."
+  },
+  {
+    "question": "What are the fees for sending money to Germany?",
+    "answer": "Fees for Germany vary. Blockchain is cheapest (avg $2), while SWIFT can be around $25."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "Can I use UPI in Singapore?",
+    "answer": "Yes, UPI is a supported payout method in Singapore for all our verified users."
+  },
+  {
+    "question": "Do you support EUR payouts?",
+    "answer": "Yes, we support local payouts in EUR for all supported corridors."
+  },
+  {
+    "question": "Is MJM IntelliPay available in Canada?",
+    "answer": "Currently we support sending FROM India, Nigeria, Qatar and receiving IN Singapore, Pakistan, UK."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "What is the exchange rate for PKR?",
+    "answer": "The current mid-market rate for PKR is approximately 1173.87 per USD, updated in real-time."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "Is MJM IntelliPay available in Canada?",
+    "answer": "Currently we support sending FROM Qatar, UK, UAE and receiving IN Philippines, Bangladesh, Nigeria."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "Is MJM IntelliPay available in Philippines?",
+    "answer": "Currently we support sending FROM Bangladesh, USA, UAE and receiving IN Pakistan, USA, Bangladesh."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "Is MJM IntelliPay available in Bangladesh?",
+    "answer": "Currently we support sending FROM Qatar, Saudi Arabia, USA and receiving IN India, UAE, USA."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "Do you support PKR payouts?",
+    "answer": "Yes, we support local payouts in PKR for all supported corridors."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "What is the maximum I can send to Singapore?",
+    "answer": "Standard accounts can send up to $10,000 per day to Singapore. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "How long does a transfer take to Nigeria?",
+    "answer": "Transfers to Nigeria usually take between 1 and 34 hours depending on the route choice."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "What is the maximum I can send to India?",
+    "answer": "Standard accounts can send up to $10,000 per day to India. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "What is the exchange rate for GBP?",
+    "answer": "The current mid-market rate for GBP is approximately 413.79 per USD, updated in real-time."
+  },
+  {
+    "question": "What are the fees for sending money to Saudi Arabia?",
+    "answer": "Fees for Saudi Arabia vary. Blockchain is cheapest (avg $5), while SWIFT can be around $28."
+  },
+  {
+    "question": "What is the exchange rate for GBP?",
+    "answer": "The current mid-market rate for GBP is approximately 1326.86 per USD, updated in real-time."
+  },
+  {
+    "question": "What is the maximum I can send to Canada?",
+    "answer": "Standard accounts can send up to $10,000 per day to Canada. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "What is the maximum I can send to Philippines?",
+    "answer": "Standard accounts can send up to $10,000 per day to Philippines. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "Why is my transaction to USA pending?",
+    "answer": "Transactions to USA may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "What are the fees for sending money to India?",
+    "answer": "Fees for India vary. Blockchain is cheapest (avg $5), while SWIFT can be around $26."
+  },
+  {
+    "question": "How long does a transfer take to Philippines?",
+    "answer": "Transfers to Philippines usually take between 4 and 37 hours depending on the route choice."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "What is the maximum I can send to UAE?",
+    "answer": "Standard accounts can send up to $10,000 per day to UAE. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Is my money safe when sending to Australia?",
+    "answer": "Yes, all transfers to Australia are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "What is the maximum I can send to UK?",
+    "answer": "Standard accounts can send up to $10,000 per day to UK. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Can I use UPI in Qatar?",
+    "answer": "Yes, UPI is a supported payout method in Qatar for all our verified users."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "What is the exchange rate for AED?",
+    "answer": "The current mid-market rate for AED is approximately 1347.14 per USD, updated in real-time."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "Is MJM IntelliPay available in Philippines?",
+    "answer": "Currently we support sending FROM India, Bangladesh, Saudi Arabia and receiving IN Saudi Arabia, Nigeria, Philippines."
+  },
+  {
+    "question": "Can I use Mobile Wallet in Bangladesh?",
+    "answer": "Yes, Mobile Wallet is a supported payout method in Bangladesh for all our verified users."
+  },
+  {
+    "question": "What is the exchange rate for GBP?",
+    "answer": "The current mid-market rate for GBP is approximately 68.76 per USD, updated in real-time."
+  },
+  {
+    "question": "Why is my transaction to Nigeria pending?",
+    "answer": "Transactions to Nigeria may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "What is the exchange rate for PKR?",
+    "answer": "The current mid-market rate for PKR is approximately 804.56 per USD, updated in real-time."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "Do you support BDT payouts?",
+    "answer": "Yes, we support local payouts in BDT for all supported corridors."
+  },
+  {
+    "question": "Can I use Bank Deposit in Saudi Arabia?",
+    "answer": "Yes, Bank Deposit is a supported payout method in Saudi Arabia for all our verified users."
+  },
+  {
+    "question": "Is my money safe when sending to UK?",
+    "answer": "Yes, all transfers to UK are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "How long does a transfer take to Qatar?",
+    "answer": "Transfers to Qatar usually take between 2 and 36 hours depending on the route choice."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "What is the exchange rate for EUR?",
+    "answer": "The current mid-market rate for EUR is approximately 165.13 per USD, updated in real-time."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "What is the maximum I can send to Philippines?",
+    "answer": "Standard accounts can send up to $10,000 per day to Philippines. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Why is my transaction to UK pending?",
+    "answer": "Transactions to UK may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "What are the fees for sending money to Germany?",
+    "answer": "Fees for Germany vary. Blockchain is cheapest (avg $5), while SWIFT can be around $30."
+  },
+  {
+    "question": "Is my money safe when sending to Singapore?",
+    "answer": "Yes, all transfers to Singapore are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "Is my money safe when sending to Philippines?",
+    "answer": "Yes, all transfers to Philippines are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "What is the exchange rate for GBP?",
+    "answer": "The current mid-market rate for GBP is approximately 1103.39 per USD, updated in real-time."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "What are the fees for sending money to Pakistan?",
+    "answer": "Fees for Pakistan vary. Blockchain is cheapest (avg $4), while SWIFT can be around $22."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "Can I use Cash Pickup in Pakistan?",
+    "answer": "Yes, Cash Pickup is a supported payout method in Pakistan for all our verified users."
+  },
+  {
+    "question": "What is the exchange rate for USD?",
+    "answer": "The current mid-market rate for USD is approximately 604.34 per USD, updated in real-time."
+  },
+  {
+    "question": "What is the maximum I can send to Saudi Arabia?",
+    "answer": "Standard accounts can send up to $10,000 per day to Saudi Arabia. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Is MJM IntelliPay available in Bangladesh?",
+    "answer": "Currently we support sending FROM Bangladesh, Australia, Philippines and receiving IN Pakistan, India, Bangladesh."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "How long does a transfer take to Philippines?",
+    "answer": "Transfers to Philippines usually take between 4 and 41 hours depending on the route choice."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "What is the exchange rate for PKR?",
+    "answer": "The current mid-market rate for PKR is approximately 848.07 per USD, updated in real-time."
+  },
+  {
+    "question": "Is my money safe when sending to Philippines?",
+    "answer": "Yes, all transfers to Philippines are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "What is the exchange rate for AED?",
+    "answer": "The current mid-market rate for AED is approximately 1395.62 per USD, updated in real-time."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "How long does a transfer take to Pakistan?",
+    "answer": "Transfers to Pakistan usually take between 2 and 27 hours depending on the route choice."
+  },
+  {
+    "question": "Why is my transaction to Philippines pending?",
+    "answer": "Transactions to Philippines may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "What is the exchange rate for AED?",
+    "answer": "The current mid-market rate for AED is approximately 1421.43 per USD, updated in real-time."
+  },
+  {
+    "question": "What is the maximum I can send to India?",
+    "answer": "Standard accounts can send up to $10,000 per day to India. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "What are the fees for sending money to UK?",
+    "answer": "Fees for UK vary. Blockchain is cheapest (avg $3), while SWIFT can be around $22."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "How long does a transfer take to Australia?",
+    "answer": "Transfers to Australia usually take between 3 and 40 hours depending on the route choice."
+  },
+  {
+    "question": "What is the maximum I can send to Philippines?",
+    "answer": "Standard accounts can send up to $10,000 per day to Philippines. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Is MJM IntelliPay available in Qatar?",
+    "answer": "Currently we support sending FROM Nigeria, Philippines, UAE and receiving IN Saudi Arabia, Nigeria, Canada."
+  },
+  {
+    "question": "Do you support SGD payouts?",
+    "answer": "Yes, we support local payouts in SGD for all supported corridors."
+  },
+  {
+    "question": "Why is my transaction to Pakistan pending?",
+    "answer": "Transactions to Pakistan may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Why is my transaction to Canada pending?",
+    "answer": "Transactions to Canada may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Is my money safe when sending to Qatar?",
+    "answer": "Yes, all transfers to Qatar are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "Why is my transaction to Germany pending?",
+    "answer": "Transactions to Germany may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Is my money safe when sending to Canada?",
+    "answer": "Yes, all transfers to Canada are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "How long does a transfer take to Bangladesh?",
+    "answer": "Transfers to Bangladesh usually take between 1 and 26 hours depending on the route choice."
+  },
+  {
+    "question": "Why is my transaction to USA pending?",
+    "answer": "Transactions to USA may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "How long does a transfer take to Philippines?",
+    "answer": "Transfers to Philippines usually take between 4 and 38 hours depending on the route choice."
+  },
+  {
+    "question": "Is my money safe when sending to Germany?",
+    "answer": "Yes, all transfers to Germany are encrypted and follow international financial compliance standards."
+  },
+  {
+    "question": "Do you support NGN payouts?",
+    "answer": "Yes, we support local payouts in NGN for all supported corridors."
+  },
+  {
+    "question": "Is MJM IntelliPay available in Nigeria?",
+    "answer": "Currently we support sending FROM Nigeria, Philippines, Pakistan and receiving IN Nigeria, USA, Australia."
+  },
+  {
+    "question": "Why is my transaction to UK pending?",
+    "answer": "Transactions to UK may be pending due to bank verification or standard AML checks in the receiving corridor."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "Can I use Bank Deposit in Singapore?",
+    "answer": "Yes, Bank Deposit is a supported payout method in Singapore for all our verified users."
+  },
+  {
+    "question": "Can I use Bank Deposit in Nigeria?",
+    "answer": "Yes, Bank Deposit is a supported payout method in Nigeria for all our verified users."
+  },
+  {
+    "question": "What is the maximum I can send to Pakistan?",
+    "answer": "Standard accounts can send up to $10,000 per day to Pakistan. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "What are the fees for sending money to Germany?",
+    "answer": "Fees for Germany vary. Blockchain is cheapest (avg $4), while SWIFT can be around $25."
+  },
+  {
+    "question": "How long does a transfer take to UK?",
+    "answer": "Transfers to UK usually take between 1 and 31 hours depending on the route choice."
+  },
+  {
+    "question": "How long does a transfer take to Qatar?",
+    "answer": "Transfers to Qatar usually take between 4 and 34 hours depending on the route choice."
+  },
+  {
+    "question": "What are the fees for sending money to Singapore?",
+    "answer": "Fees for Singapore vary. Blockchain is cheapest (avg $3), while SWIFT can be around $23."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  },
+  {
+    "question": "What are the fees for sending money to Bangladesh?",
+    "answer": "Fees for Bangladesh vary. Blockchain is cheapest (avg $2), while SWIFT can be around $29."
+  },
+  {
+    "question": "Can I use Cash Pickup in USA?",
+    "answer": "Yes, Cash Pickup is a supported payout method in USA for all our verified users."
+  },
+  {
+    "question": "What are the fees for sending money to UAE?",
+    "answer": "Fees for UAE vary. Blockchain is cheapest (avg $2), while SWIFT can be around $28."
+  },
+  {
+    "question": "How do I track my transfer?",
+    "answer": "You can track any transfer using your Transaction ID in the 'Activity' tab of your dashboard."
+  },
+  {
+    "question": "What are the fees for sending money to Pakistan?",
+    "answer": "Fees for Pakistan vary. Blockchain is cheapest (avg $3), while SWIFT can be around $16."
+  },
+  {
+    "question": "What is the exchange rate for NGN?",
+    "answer": "The current mid-market rate for NGN is approximately 108.7 per USD, updated in real-time."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "What is the maximum I can send to Germany?",
+    "answer": "Standard accounts can send up to $10,000 per day to Germany. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, MJM IntelliPay shows all fees upfront including the speed fee and route cost."
+  },
+  {
+    "question": "How long does a transfer take to Germany?",
+    "answer": "Transfers to Germany usually take between 2 and 41 hours depending on the route choice."
+  },
+  {
+    "question": "What is the maximum I can send to Saudi Arabia?",
+    "answer": "Standard accounts can send up to $10,000 per day to Saudi Arabia. Higher limits require KYC Level 2."
+  },
+  {
+    "question": "Can I cancel a transfer after it's been sent?",
+    "answer": "Transfers can only be cancelled before they reach 'Processing' status. Usually within the first 10 minutes."
+  },
+  {
+    "question": "What is the exchange rate for GBP?",
+    "answer": "The current mid-market rate for GBP is approximately 420.89 per USD, updated in real-time."
+  },
+  {
+    "question": "My payment failed, what should I do?",
+    "answer": "Please check your card details or balance. If the amount was debited, it will be refunded within 3-5 business days."
+  }
+]

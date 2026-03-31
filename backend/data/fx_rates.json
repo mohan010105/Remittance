@@ -1,0 +1,1602 @@
+[
+  {
+    "base_currency": "PKR",
+    "target_currency": "IDR",
+    "exchange_rate": 55.3341,
+    "volatility_score": 0.091,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-21T20:05:18.210682+00:00"
+  },
+  {
+    "base_currency": "EUR",
+    "target_currency": "AED",
+    "exchange_rate": 4.0252,
+    "volatility_score": 0.096,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T18:05:18.210706+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "GBP",
+    "exchange_rate": 0.0142,
+    "volatility_score": 0.057,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T05:05:18.210716+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "GBP",
+    "exchange_rate": 0.0095,
+    "volatility_score": 0.041,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-21T10:05:18.210723+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "QAR",
+    "exchange_rate": 0.0428,
+    "volatility_score": 0.041,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-20T10:05:18.210728+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "SGD",
+    "exchange_rate": 0.024,
+    "volatility_score": 0.029,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T21:05:18.210734+00:00"
+  },
+  {
+    "base_currency": "IDR",
+    "target_currency": "VND",
+    "exchange_rate": 1.6006,
+    "volatility_score": 0.056,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-24T06:05:18.210739+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "NGN",
+    "exchange_rate": 0.0593,
+    "volatility_score": 0.044,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-19T14:05:18.210744+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "AUD",
+    "exchange_rate": 1.1046,
+    "volatility_score": 0.032,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-22T21:05:18.210748+00:00"
+  },
+  {
+    "base_currency": "EUR",
+    "target_currency": "AED",
+    "exchange_rate": 4.061,
+    "volatility_score": 0.069,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-20T15:05:18.210753+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "GBP",
+    "exchange_rate": 0.2144,
+    "volatility_score": 0.097,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T20:05:18.210758+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "EUR",
+    "exchange_rate": 0.617,
+    "volatility_score": 0.03,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T19:05:18.210763+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "NGN",
+    "exchange_rate": 17.497,
+    "volatility_score": 0.05,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-19T12:05:18.210767+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "VND",
+    "exchange_rate": 450.3695,
+    "volatility_score": 0.069,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T07:05:18.210772+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "SAR",
+    "exchange_rate": 0.0346,
+    "volatility_score": 0.071,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-19T21:05:18.210777+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "AUD",
+    "exchange_rate": 0.4214,
+    "volatility_score": 0.067,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-22T15:05:18.210783+00:00"
+  },
+  {
+    "base_currency": "NGN",
+    "target_currency": "KES",
+    "exchange_rate": 0.0937,
+    "volatility_score": 0.059,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-23T10:05:18.210788+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "QAR",
+    "exchange_rate": 0.0264,
+    "volatility_score": 0.06,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-22T10:05:18.210793+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "NGN",
+    "exchange_rate": 13.5013,
+    "volatility_score": 0.014,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T06:05:18.210798+00:00"
+  },
+  {
+    "base_currency": "MXN",
+    "target_currency": "GBP",
+    "exchange_rate": 0.0481,
+    "volatility_score": 0.042,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T10:05:18.210804+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "GBP",
+    "exchange_rate": 0.0,
+    "volatility_score": 0.066,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-20T02:05:18.210809+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "CAD",
+    "exchange_rate": 0.0001,
+    "volatility_score": 0.053,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T01:05:18.210814+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "EUR",
+    "exchange_rate": 0.0113,
+    "volatility_score": 0.064,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T11:05:18.210820+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "VND",
+    "exchange_rate": 181.5798,
+    "volatility_score": 0.068,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T22:05:18.210825+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "VND",
+    "exchange_rate": 18016.2697,
+    "volatility_score": 0.045,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-20T05:05:18.210830+00:00"
+  },
+  {
+    "base_currency": "PKR",
+    "target_currency": "MXN",
+    "exchange_rate": 0.0601,
+    "volatility_score": 0.072,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-22T06:05:18.210835+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "BDT",
+    "exchange_rate": 29.325,
+    "volatility_score": 0.059,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T17:05:18.210840+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "EUR",
+    "exchange_rate": 0.6014,
+    "volatility_score": 0.074,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-22T23:05:18.210845+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "BDT",
+    "exchange_rate": 83.4722,
+    "volatility_score": 0.014,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T17:05:18.210850+00:00"
+  },
+  {
+    "base_currency": "EUR",
+    "target_currency": "SAR",
+    "exchange_rate": 4.0509,
+    "volatility_score": 0.03,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-20T04:05:18.210854+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "AED",
+    "exchange_rate": 2.7094,
+    "volatility_score": 0.077,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-21T15:05:18.210859+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "MXN",
+    "exchange_rate": 0.0007,
+    "volatility_score": 0.081,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-19T21:05:18.210863+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "VND",
+    "exchange_rate": 6858.514,
+    "volatility_score": 0.028,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T20:05:18.210869+00:00"
+  },
+  {
+    "base_currency": "MXN",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0778,
+    "volatility_score": 0.026,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-24T17:05:18.210874+00:00"
+  },
+  {
+    "base_currency": "PKR",
+    "target_currency": "INR",
+    "exchange_rate": 0.3016,
+    "volatility_score": 0.046,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-23T03:05:18.210879+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "NGN",
+    "exchange_rate": 1055.6059,
+    "volatility_score": 0.067,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-23T12:05:18.210884+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "SGD",
+    "exchange_rate": 0.9692,
+    "volatility_score": 0.028,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T07:05:18.210889+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "IDR",
+    "exchange_rate": 4367.7427,
+    "volatility_score": 0.058,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-21T23:05:18.210894+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "BDT",
+    "exchange_rate": 28.4733,
+    "volatility_score": 0.059,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-24T11:05:18.210899+00:00"
+  },
+  {
+    "base_currency": "MXN",
+    "target_currency": "GBP",
+    "exchange_rate": 0.0472,
+    "volatility_score": 0.057,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T10:05:18.210909+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "AUD",
+    "exchange_rate": 1.1267,
+    "volatility_score": 0.049,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T15:05:18.210916+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "IDR",
+    "exchange_rate": 4175.243,
+    "volatility_score": 0.024,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-22T05:05:18.210922+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "INR",
+    "exchange_rate": 0.7461,
+    "volatility_score": 0.055,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-24T18:05:18.210928+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "IDR",
+    "exchange_rate": 10135.478,
+    "volatility_score": 0.062,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-22T00:05:18.210933+00:00"
+  },
+  {
+    "base_currency": "IDR",
+    "target_currency": "BDT",
+    "exchange_rate": 0.007,
+    "volatility_score": 0.07,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-22T09:05:18.210938+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "IDR",
+    "exchange_rate": 0.6383,
+    "volatility_score": 0.042,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T19:05:18.210942+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "PHP",
+    "exchange_rate": 15.6599,
+    "volatility_score": 0.071,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-24T07:05:18.210947+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "QAR",
+    "exchange_rate": 2.7961,
+    "volatility_score": 0.055,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-22T18:05:18.210952+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "USD",
+    "exchange_rate": 0.009,
+    "volatility_score": 0.095,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-23T15:05:18.210958+00:00"
+  },
+  {
+    "base_currency": "GBP",
+    "target_currency": "NGN",
+    "exchange_rate": 1802.295,
+    "volatility_score": 0.013,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T13:05:18.210963+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "PKR",
+    "exchange_rate": 3.3422,
+    "volatility_score": 0.034,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-21T07:05:18.210968+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "VND",
+    "exchange_rate": 189.0884,
+    "volatility_score": 0.1,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T01:05:18.210973+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "MXN",
+    "exchange_rate": 4.5365,
+    "volatility_score": 0.085,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T01:05:18.210978+00:00"
+  },
+  {
+    "base_currency": "PKR",
+    "target_currency": "KES",
+    "exchange_rate": 0.485,
+    "volatility_score": 0.017,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T06:05:18.210982+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "AUD",
+    "exchange_rate": 0.0269,
+    "volatility_score": 0.012,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-21T05:05:18.210987+00:00"
+  },
+  {
+    "base_currency": "MXN",
+    "target_currency": "CAD",
+    "exchange_rate": 0.0821,
+    "volatility_score": 0.035,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T21:05:18.210992+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "NGN",
+    "exchange_rate": 401.3126,
+    "volatility_score": 0.078,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-19T07:05:18.210997+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "VND",
+    "exchange_rate": 18877.1421,
+    "volatility_score": 0.032,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-20T06:05:18.211003+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "AUD",
+    "exchange_rate": 0.0278,
+    "volatility_score": 0.085,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T20:05:18.211009+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "PHP",
+    "exchange_rate": 0.6705,
+    "volatility_score": 0.079,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-20T01:05:18.211013+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "MXN",
+    "exchange_rate": 0.0007,
+    "volatility_score": 0.071,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-23T10:05:18.211018+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "VND",
+    "exchange_rate": 297.4359,
+    "volatility_score": 0.032,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-22T02:05:18.211023+00:00"
+  },
+  {
+    "base_currency": "PKR",
+    "target_currency": "PHP",
+    "exchange_rate": 0.1968,
+    "volatility_score": 0.075,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T11:05:18.211028+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0165,
+    "volatility_score": 0.053,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-24T05:05:18.211033+00:00"
+  },
+  {
+    "base_currency": "QAR",
+    "target_currency": "CAD",
+    "exchange_rate": 0.3602,
+    "volatility_score": 0.077,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-19T05:05:18.211038+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "GBP",
+    "exchange_rate": 0.2183,
+    "volatility_score": 0.088,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-21T08:05:18.211043+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "INR",
+    "exchange_rate": 81.7369,
+    "volatility_score": 0.018,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-24T02:05:18.211048+00:00"
+  },
+  {
+    "base_currency": "EUR",
+    "target_currency": "AED",
+    "exchange_rate": 3.9531,
+    "volatility_score": 0.09,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-22T02:05:18.211053+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "AUD",
+    "exchange_rate": 0.4008,
+    "volatility_score": 0.04,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T11:05:18.211057+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "INR",
+    "exchange_rate": 54.9483,
+    "volatility_score": 0.059,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T07:05:18.211062+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "AUD",
+    "exchange_rate": 0.4174,
+    "volatility_score": 0.019,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-22T22:05:18.211066+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "SGD",
+    "exchange_rate": 0.8759,
+    "volatility_score": 0.033,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-21T11:05:18.211072+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "KES",
+    "exchange_rate": 99.6706,
+    "volatility_score": 0.068,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T23:05:18.211077+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "SGD",
+    "exchange_rate": 0.9965,
+    "volatility_score": 0.076,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-21T22:05:18.211082+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "PHP",
+    "exchange_rate": 40.9307,
+    "volatility_score": 0.06,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T00:05:18.211086+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "INR",
+    "exchange_rate": 60.3564,
+    "volatility_score": 0.059,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-21T21:05:18.211091+00:00"
+  },
+  {
+    "base_currency": "GBP",
+    "target_currency": "PHP",
+    "exchange_rate": 70.8164,
+    "volatility_score": 0.04,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T14:05:18.211095+00:00"
+  },
+  {
+    "base_currency": "IDR",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0001,
+    "volatility_score": 0.051,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T06:05:18.211100+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "GBP",
+    "exchange_rate": 0.0059,
+    "volatility_score": 0.031,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T19:05:18.211106+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "INR",
+    "exchange_rate": 85.719,
+    "volatility_score": 0.023,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-26T00:05:18.211111+00:00"
+  },
+  {
+    "base_currency": "NGN",
+    "target_currency": "BDT",
+    "exchange_rate": 0.0745,
+    "volatility_score": 0.081,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T18:05:18.211115+00:00"
+  },
+  {
+    "base_currency": "MXN",
+    "target_currency": "NGN",
+    "exchange_rate": 85.1308,
+    "volatility_score": 0.014,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T12:05:18.211120+00:00"
+  },
+  {
+    "base_currency": "GBP",
+    "target_currency": "AUD",
+    "exchange_rate": 1.9269,
+    "volatility_score": 0.066,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-24T10:05:18.211127+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "EUR",
+    "exchange_rate": 0.0082,
+    "volatility_score": 0.018,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T01:05:18.211131+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "AED",
+    "exchange_rate": 0.0269,
+    "volatility_score": 0.089,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T00:05:18.211137+00:00"
+  },
+  {
+    "base_currency": "GBP",
+    "target_currency": "CAD",
+    "exchange_rate": 1.6765,
+    "volatility_score": 0.083,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-20T18:05:18.211141+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "GBP",
+    "exchange_rate": 0.506,
+    "volatility_score": 0.057,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-20T23:05:18.211146+00:00"
+  },
+  {
+    "base_currency": "MXN",
+    "target_currency": "AED",
+    "exchange_rate": 0.2249,
+    "volatility_score": 0.037,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-24T22:05:18.211151+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "VND",
+    "exchange_rate": 18562.296,
+    "volatility_score": 0.052,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T13:05:18.211155+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "CAD",
+    "exchange_rate": 0.376,
+    "volatility_score": 0.07,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-26T02:05:18.211161+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "USD",
+    "exchange_rate": 0.7331,
+    "volatility_score": 0.075,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-19T23:05:18.211166+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "INR",
+    "exchange_rate": 55.147,
+    "volatility_score": 0.098,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-20T06:05:18.211171+00:00"
+  },
+  {
+    "base_currency": "EUR",
+    "target_currency": "SAR",
+    "exchange_rate": 4.0414,
+    "volatility_score": 0.07,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T16:05:18.211175+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "CAD",
+    "exchange_rate": 1.3894,
+    "volatility_score": 0.028,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T19:05:18.211181+00:00"
+  },
+  {
+    "base_currency": "IDR",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0001,
+    "volatility_score": 0.083,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-19T15:05:18.211186+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "VND",
+    "exchange_rate": 6825.8741,
+    "volatility_score": 0.035,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-19T05:05:18.211190+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "KES",
+    "exchange_rate": 1.2059,
+    "volatility_score": 0.099,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T22:05:18.211195+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "NGN",
+    "exchange_rate": 17.5227,
+    "volatility_score": 0.083,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T06:05:18.211200+00:00"
+  },
+  {
+    "base_currency": "NGN",
+    "target_currency": "PKR",
+    "exchange_rate": 0.1975,
+    "volatility_score": 0.034,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-20T14:05:18.211205+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "AUD",
+    "exchange_rate": 0.0001,
+    "volatility_score": 0.046,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-24T10:05:18.211210+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "MXN",
+    "exchange_rate": 0.123,
+    "volatility_score": 0.072,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-24T10:05:18.211215+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "VND",
+    "exchange_rate": 18846.1066,
+    "volatility_score": 0.086,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T15:05:18.211220+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "GBP",
+    "exchange_rate": 0.7774,
+    "volatility_score": 0.05,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-22T00:05:18.211225+00:00"
+  },
+  {
+    "base_currency": "NGN",
+    "target_currency": "USD",
+    "exchange_rate": 0.0007,
+    "volatility_score": 0.019,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-22T19:05:18.211229+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "PKR",
+    "exchange_rate": 0.0109,
+    "volatility_score": 0.099,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T23:05:18.211234+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "USD",
+    "exchange_rate": 0.7364,
+    "volatility_score": 0.092,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-24T11:05:18.211239+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "KES",
+    "exchange_rate": 136.4417,
+    "volatility_score": 0.095,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-19T17:05:18.211244+00:00"
+  },
+  {
+    "base_currency": "EUR",
+    "target_currency": "NGN",
+    "exchange_rate": 1622.3777,
+    "volatility_score": 0.071,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-20T11:05:18.211248+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "SGD",
+    "exchange_rate": 0.3691,
+    "volatility_score": 0.012,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-22T22:05:18.211252+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "QAR",
+    "exchange_rate": 0.0649,
+    "volatility_score": 0.053,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-21T08:05:18.211258+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "BDT",
+    "exchange_rate": 0.0044,
+    "volatility_score": 0.045,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T11:05:18.211263+00:00"
+  },
+  {
+    "base_currency": "QAR",
+    "target_currency": "PKR",
+    "exchange_rate": 78.7295,
+    "volatility_score": 0.077,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T15:05:18.211268+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "PKR",
+    "exchange_rate": 76.4511,
+    "volatility_score": 0.049,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T14:05:18.211272+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "NGN",
+    "exchange_rate": 1418.2242,
+    "volatility_score": 0.018,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-24T11:05:18.211277+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "GBP",
+    "exchange_rate": 0.2167,
+    "volatility_score": 0.095,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T12:05:18.211282+00:00"
+  },
+  {
+    "base_currency": "NGN",
+    "target_currency": "QAR",
+    "exchange_rate": 0.0025,
+    "volatility_score": 0.052,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-21T19:05:18.211287+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "GBP",
+    "exchange_rate": 0.2127,
+    "volatility_score": 0.028,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-22T00:05:18.211291+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "PHP",
+    "exchange_rate": 0.4986,
+    "volatility_score": 0.056,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-20T13:05:18.211296+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "MXN",
+    "exchange_rate": 0.2047,
+    "volatility_score": 0.044,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-24T15:05:18.211300+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "GBP",
+    "exchange_rate": 0.7772,
+    "volatility_score": 0.028,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T03:05:18.211306+00:00"
+  },
+  {
+    "base_currency": "PKR",
+    "target_currency": "SAR",
+    "exchange_rate": 0.0131,
+    "volatility_score": 0.094,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T13:05:18.211312+00:00"
+  },
+  {
+    "base_currency": "GBP",
+    "target_currency": "IDR",
+    "exchange_rate": 20065.0883,
+    "volatility_score": 0.01,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T21:05:18.211324+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "QAR",
+    "exchange_rate": 0.0277,
+    "volatility_score": 0.086,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-20T04:05:18.211329+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "SAR",
+    "exchange_rate": 2.7295,
+    "volatility_score": 0.069,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-21T19:05:18.211334+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "AUD",
+    "exchange_rate": 1.1041,
+    "volatility_score": 0.084,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-23T10:05:18.211339+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "AED",
+    "exchange_rate": 0.0673,
+    "volatility_score": 0.06,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-22T07:05:18.211343+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "IDR",
+    "exchange_rate": 15848.754,
+    "volatility_score": 0.098,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-19T11:05:18.211348+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "EUR",
+    "exchange_rate": 0.6918,
+    "volatility_score": 0.024,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-26T03:05:18.211352+00:00"
+  },
+  {
+    "base_currency": "MXN",
+    "target_currency": "KES",
+    "exchange_rate": 8.0043,
+    "volatility_score": 0.026,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T16:05:18.211357+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "AED",
+    "exchange_rate": 2.7571,
+    "volatility_score": 0.031,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-24T02:05:18.211362+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "INR",
+    "exchange_rate": 63.9098,
+    "volatility_score": 0.053,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T11:05:18.211367+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "SAR",
+    "exchange_rate": 2.3978,
+    "volatility_score": 0.012,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T01:05:18.211372+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "PKR",
+    "exchange_rate": 205.0368,
+    "volatility_score": 0.033,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T07:05:18.211376+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "MXN",
+    "exchange_rate": 12.8294,
+    "volatility_score": 0.078,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-24T22:05:18.211383+00:00"
+  },
+  {
+    "base_currency": "GBP",
+    "target_currency": "USD",
+    "exchange_rate": 1.3019,
+    "volatility_score": 0.057,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T19:05:18.211387+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "EUR",
+    "exchange_rate": 0.2455,
+    "volatility_score": 0.063,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T07:05:18.211392+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "EUR",
+    "exchange_rate": 0.0082,
+    "volatility_score": 0.038,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T23:05:18.211396+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0001,
+    "volatility_score": 0.028,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-21T04:05:18.211402+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0001,
+    "volatility_score": 0.03,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-22T02:05:18.211407+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "GBP",
+    "exchange_rate": 0.0058,
+    "volatility_score": 0.047,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-19T13:05:18.211413+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "PHP",
+    "exchange_rate": 37.4935,
+    "volatility_score": 0.051,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T18:05:18.211418+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "IDR",
+    "exchange_rate": 277.1542,
+    "volatility_score": 0.027,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-26T01:05:18.211423+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "AUD",
+    "exchange_rate": 0.0275,
+    "volatility_score": 0.048,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T17:05:18.211428+00:00"
+  },
+  {
+    "base_currency": "QAR",
+    "target_currency": "USD",
+    "exchange_rate": 0.2729,
+    "volatility_score": 0.078,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T17:05:18.211432+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "USD",
+    "exchange_rate": 0.2788,
+    "volatility_score": 0.048,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T04:05:18.211437+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "SGD",
+    "exchange_rate": 1.3758,
+    "volatility_score": 0.01,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-19T14:05:18.211442+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "AED",
+    "exchange_rate": 2.6861,
+    "volatility_score": 0.088,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T15:05:18.211447+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "EUR",
+    "exchange_rate": 0.016,
+    "volatility_score": 0.017,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-26T05:05:18.211451+00:00"
+  },
+  {
+    "base_currency": "EUR",
+    "target_currency": "QAR",
+    "exchange_rate": 3.8418,
+    "volatility_score": 0.086,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T08:05:18.211456+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "SAR",
+    "exchange_rate": 0.0273,
+    "volatility_score": 0.015,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T20:05:18.211462+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "SAR",
+    "exchange_rate": 2.8013,
+    "volatility_score": 0.074,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T01:05:18.211466+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "AUD",
+    "exchange_rate": 0.4131,
+    "volatility_score": 0.031,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-23T04:05:18.211471+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0124,
+    "volatility_score": 0.039,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-24T08:05:18.211476+00:00"
+  },
+  {
+    "base_currency": "MXN",
+    "target_currency": "GBP",
+    "exchange_rate": 0.0465,
+    "volatility_score": 0.07,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T15:05:18.211481+00:00"
+  },
+  {
+    "base_currency": "QAR",
+    "target_currency": "INR",
+    "exchange_rate": 22.806,
+    "volatility_score": 0.03,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-19T05:05:18.211486+00:00"
+  },
+  {
+    "base_currency": "QAR",
+    "target_currency": "PKR",
+    "exchange_rate": 78.5131,
+    "volatility_score": 0.075,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T10:05:18.211491+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "IDR",
+    "exchange_rate": 0.6172,
+    "volatility_score": 0.074,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-23T23:05:18.211496+00:00"
+  },
+  {
+    "base_currency": "IDR",
+    "target_currency": "PHP",
+    "exchange_rate": 0.0036,
+    "volatility_score": 0.046,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T19:05:18.211501+00:00"
+  },
+  {
+    "base_currency": "VND",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0001,
+    "volatility_score": 0.08,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-23T13:05:18.211506+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0098,
+    "volatility_score": 0.037,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-24T01:05:18.211512+00:00"
+  },
+  {
+    "base_currency": "GBP",
+    "target_currency": "USD",
+    "exchange_rate": 1.2813,
+    "volatility_score": 0.044,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-19T20:05:18.211517+00:00"
+  },
+  {
+    "base_currency": "EUR",
+    "target_currency": "MXN",
+    "exchange_rate": 18.194,
+    "volatility_score": 0.081,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-21T05:05:18.211522+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "IDR",
+    "exchange_rate": 139.6368,
+    "volatility_score": 0.029,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-23T19:05:18.211527+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "PHP",
+    "exchange_rate": 14.5479,
+    "volatility_score": 0.08,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T02:05:18.211531+00:00"
+  },
+  {
+    "base_currency": "IDR",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0001,
+    "volatility_score": 0.016,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-23T02:05:18.211536+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "SAR",
+    "exchange_rate": 0.0278,
+    "volatility_score": 0.061,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T16:05:18.211541+00:00"
+  },
+  {
+    "base_currency": "IDR",
+    "target_currency": "USD",
+    "exchange_rate": 0.0001,
+    "volatility_score": 0.051,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T16:05:18.211546+00:00"
+  },
+  {
+    "base_currency": "PHP",
+    "target_currency": "SAR",
+    "exchange_rate": 0.0678,
+    "volatility_score": 0.057,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-21T11:05:18.211551+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "VND",
+    "exchange_rate": 185.9742,
+    "volatility_score": 0.029,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-25T05:05:18.211556+00:00"
+  },
+  {
+    "base_currency": "IDR",
+    "target_currency": "CAD",
+    "exchange_rate": 0.0001,
+    "volatility_score": 0.067,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-23T16:05:18.211560+00:00"
+  },
+  {
+    "base_currency": "EUR",
+    "target_currency": "PHP",
+    "exchange_rate": 62.0731,
+    "volatility_score": 0.026,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T05:05:18.211565+00:00"
+  },
+  {
+    "base_currency": "NGN",
+    "target_currency": "SAR",
+    "exchange_rate": 0.0026,
+    "volatility_score": 0.086,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-19T11:05:18.211569+00:00"
+  },
+  {
+    "base_currency": "NGN",
+    "target_currency": "USD",
+    "exchange_rate": 0.0007,
+    "volatility_score": 0.08,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-19T23:05:18.211574+00:00"
+  },
+  {
+    "base_currency": "PKR",
+    "target_currency": "SGD",
+    "exchange_rate": 0.0048,
+    "volatility_score": 0.028,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T16:05:18.211579+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "KES",
+    "exchange_rate": 99.8371,
+    "volatility_score": 0.076,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-20T22:05:18.211584+00:00"
+  },
+  {
+    "base_currency": "PKR",
+    "target_currency": "IDR",
+    "exchange_rate": 57.2173,
+    "volatility_score": 0.059,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-22T19:05:18.211589+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "QAR",
+    "exchange_rate": 0.0277,
+    "volatility_score": 0.073,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-26T04:05:18.211593+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "QAR",
+    "exchange_rate": 0.993,
+    "volatility_score": 0.068,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T02:05:18.211598+00:00"
+  },
+  {
+    "base_currency": "BDT",
+    "target_currency": "CAD",
+    "exchange_rate": 0.0126,
+    "volatility_score": 0.024,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-24T17:05:18.211603+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "PKR",
+    "exchange_rate": 276.2656,
+    "volatility_score": 0.048,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T21:05:18.211608+00:00"
+  },
+  {
+    "base_currency": "QAR",
+    "target_currency": "MXN",
+    "exchange_rate": 4.4672,
+    "volatility_score": 0.08,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-20T05:05:18.211613+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "EUR",
+    "exchange_rate": 0.0109,
+    "volatility_score": 0.023,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-23T12:05:18.211618+00:00"
+  },
+  {
+    "base_currency": "NGN",
+    "target_currency": "KES",
+    "exchange_rate": 0.0905,
+    "volatility_score": 0.018,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-24T12:05:18.211622+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "VND",
+    "exchange_rate": 296.1664,
+    "volatility_score": 0.099,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-21T14:05:18.211627+00:00"
+  },
+  {
+    "base_currency": "SAR",
+    "target_currency": "CAD",
+    "exchange_rate": 0.3621,
+    "volatility_score": 0.09,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-23T17:05:18.211633+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "NGN",
+    "exchange_rate": 1064.0406,
+    "volatility_score": 0.026,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-20T14:05:18.211639+00:00"
+  },
+  {
+    "base_currency": "NGN",
+    "target_currency": "QAR",
+    "exchange_rate": 0.0025,
+    "volatility_score": 0.054,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-20T01:05:18.211644+00:00"
+  },
+  {
+    "base_currency": "MXN",
+    "target_currency": "VND",
+    "exchange_rate": 1459.1956,
+    "volatility_score": 0.092,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-21T05:05:18.211648+00:00"
+  },
+  {
+    "base_currency": "INR",
+    "target_currency": "QAR",
+    "exchange_rate": 0.0448,
+    "volatility_score": 0.012,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T19:05:18.211653+00:00"
+  },
+  {
+    "base_currency": "MXN",
+    "target_currency": "BDT",
+    "exchange_rate": 6.6627,
+    "volatility_score": 0.097,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-20T05:05:18.211658+00:00"
+  },
+  {
+    "base_currency": "CAD",
+    "target_currency": "EUR",
+    "exchange_rate": 0.6859,
+    "volatility_score": 0.079,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-22T08:05:18.211663+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "VND",
+    "exchange_rate": 24354.3102,
+    "volatility_score": 0.066,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T14:05:18.211668+00:00"
+  },
+  {
+    "base_currency": "QAR",
+    "target_currency": "PKR",
+    "exchange_rate": 75.7912,
+    "volatility_score": 0.06,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-24T09:05:18.211672+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "MXN",
+    "exchange_rate": 11.1518,
+    "volatility_score": 0.077,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-19T23:05:18.211677+00:00"
+  },
+  {
+    "base_currency": "KES",
+    "target_currency": "EUR",
+    "exchange_rate": 0.0069,
+    "volatility_score": 0.063,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-22T13:05:18.211682+00:00"
+  },
+  {
+    "base_currency": "AED",
+    "target_currency": "VND",
+    "exchange_rate": 6572.6539,
+    "volatility_score": 0.096,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-25T21:05:18.211686+00:00"
+  },
+  {
+    "base_currency": "SGD",
+    "target_currency": "IDR",
+    "exchange_rate": 11649.79,
+    "volatility_score": 0.051,
+    "liquidity_level": "High",
+    "timestamp": "2026-03-21T08:05:18.211691+00:00"
+  },
+  {
+    "base_currency": "AUD",
+    "target_currency": "PKR",
+    "exchange_rate": 184.1728,
+    "volatility_score": 0.077,
+    "liquidity_level": "Medium",
+    "timestamp": "2026-03-25T05:05:18.211696+00:00"
+  },
+  {
+    "base_currency": "USD",
+    "target_currency": "SGD",
+    "exchange_rate": 1.3183,
+    "volatility_score": 0.041,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-24T00:05:18.211702+00:00"
+  },
+  {
+    "base_currency": "PKR",
+    "target_currency": "VND",
+    "exchange_rate": 88.9109,
+    "volatility_score": 0.073,
+    "liquidity_level": "Low",
+    "timestamp": "2026-03-19T18:05:18.211707+00:00"
+  }
+]

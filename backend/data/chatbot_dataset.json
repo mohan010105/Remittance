@@ -1,0 +1,1802 @@
+[
+  {
+    "question": "What is the fee for sending money to Saudi Arabia?",
+    "answer": "Fees for Saudi Arabia start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Australia?",
+    "answer": "Fees for Australia start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Australia?",
+    "answer": "Blockchain transfers to Australia are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in Bangladesh collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Bangladesh.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Nigeria?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Nigeria are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the fee for sending money to USA?",
+    "answer": "Fees for USA start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to QAR rate?",
+    "answer": "The current real-time rate for USD to QAR is 948.42. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Where is my transfer to Qatar?",
+    "answer": "Your transfer TX-0D2FFF to Qatar is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "What is the fee for sending money to Bangladesh?",
+    "answer": "Fees for Bangladesh start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to AED rate?",
+    "answer": "The current real-time rate for USD to AED is 621.31. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Is it safe to send large amounts to Canada?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Canada are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "Is it safe to send large amounts to Canada?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Canada are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the USD to QAR rate?",
+    "answer": "The current real-time rate for USD to QAR is 854.7. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the fee for sending money to Canada?",
+    "answer": "Fees for Canada start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to PKR rate?",
+    "answer": "The current real-time rate for USD to PKR is 914.98. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the fee for sending money to Kenya?",
+    "answer": "Fees for Kenya start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to UK?",
+    "answer": "Blockchain transfers to UK are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to IDR rate?",
+    "answer": "The current real-time rate for USD to IDR is 793.1. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Nigeria?",
+    "answer": "Fees for Nigeria start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Where is my transfer to UAE?",
+    "answer": "Your transfer TX-921983 to UAE is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Australia?",
+    "answer": "Blockchain transfers to Australia are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in Germany collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Germany.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in Qatar collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Qatar.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Saudi Arabia?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Saudi Arabia are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the fee for sending money to UK?",
+    "answer": "Fees for UK start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Pakistan collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Pakistan.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Vietnam?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Vietnam are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Indonesia?",
+    "answer": "Blockchain transfers to Indonesia are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Philippines?",
+    "answer": "Your transfer TX-B57FB0 to Philippines is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Can my receiver in Indonesia collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Indonesia.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in UK collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across UK.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in Vietnam collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Vietnam.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Singapore?",
+    "answer": "Fees for Singapore start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in UK collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across UK.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Nigeria?",
+    "answer": "Blockchain transfers to Nigeria are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to India?",
+    "answer": "Your transfer TX-ACF7A3 to India is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "What is the fee for sending money to Pakistan?",
+    "answer": "Fees for Pakistan start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Canada?",
+    "answer": "Blockchain transfers to Canada are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Nigeria?",
+    "answer": "Fees for Nigeria start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to NGN rate?",
+    "answer": "The current real-time rate for USD to NGN is 523.41. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Where is my transfer to Vietnam?",
+    "answer": "Your transfer TX-E6B0D8 to Vietnam is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Where is my transfer to Philippines?",
+    "answer": "Your transfer TX-F7D565 to Philippines is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "What is the USD to GBP rate?",
+    "answer": "The current real-time rate for USD to GBP is 217.9. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Canada?",
+    "answer": "Blockchain transfers to Canada are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to USA?",
+    "answer": "Fees for USA start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Is it safe to send large amounts to Kenya?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Kenya are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Mexico?",
+    "answer": "Your transfer TX-2BD8C5 to Mexico is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in Qatar collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Qatar.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Australia?",
+    "answer": "Blockchain transfers to Australia are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Philippines?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Philippines are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the USD to AUD rate?",
+    "answer": "The current real-time rate for USD to AUD is 720.44. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Can my receiver in UAE collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across UAE.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in Australia collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Australia.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Singapore?",
+    "answer": "Blockchain transfers to Singapore are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in Bangladesh collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Bangladesh.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to USA?",
+    "answer": "Your transfer TX-572315 to USA is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the fee for sending money to Qatar?",
+    "answer": "Fees for Qatar start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Kenya collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Kenya.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Singapore?",
+    "answer": "Fees for Singapore start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Indonesia collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Indonesia.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Canada?",
+    "answer": "Fees for Canada start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the fee for sending money to UK?",
+    "answer": "Fees for UK start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the fee for sending money to Indonesia?",
+    "answer": "Fees for Indonesia start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in UK collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across UK.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Pakistan?",
+    "answer": "Blockchain transfers to Pakistan are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to NGN rate?",
+    "answer": "The current real-time rate for USD to NGN is 562.53. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the fee for sending money to Mexico?",
+    "answer": "Fees for Mexico start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Is it safe to send large amounts to Nigeria?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Nigeria are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "Can my receiver in Saudi Arabia collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Saudi Arabia.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Qatar?",
+    "answer": "Fees for Qatar start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Pakistan collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Pakistan.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Qatar?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Qatar are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the fee for sending money to Australia?",
+    "answer": "Fees for Australia start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Saudi Arabia?",
+    "answer": "Blockchain transfers to Saudi Arabia are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Australia?",
+    "answer": "Fees for Australia start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Is it safe to send large amounts to Bangladesh?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Bangladesh are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Is it safe to send large amounts to Singapore?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Singapore are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Vietnam?",
+    "answer": "Blockchain transfers to Vietnam are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Is it safe to send large amounts to Mexico?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Mexico are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "Where is my transfer to Australia?",
+    "answer": "Your transfer TX-810983 to Australia is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to UK?",
+    "answer": "Blockchain transfers to UK are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Kenya?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Kenya are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the USD to EUR rate?",
+    "answer": "The current real-time rate for USD to EUR is 69.28. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the fee for sending money to USA?",
+    "answer": "Fees for USA start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Nigeria collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Nigeria.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to VND rate?",
+    "answer": "The current real-time rate for USD to VND is 340.27. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the fee for sending money to India?",
+    "answer": "Fees for India start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Indonesia?",
+    "answer": "Your transfer TX-CC27D1 to Indonesia is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Can my receiver in USA collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across USA.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Germany?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Germany are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Bangladesh?",
+    "answer": "Blockchain transfers to Bangladesh are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Bangladesh?",
+    "answer": "Your transfer TX-0AB0C7 to Bangladesh is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Can my receiver in India collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across India.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Mexico?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Mexico are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Pakistan?",
+    "answer": "Blockchain transfers to Pakistan are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to IDR rate?",
+    "answer": "The current real-time rate for USD to IDR is 672.61. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in USA collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across USA.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to BDT rate?",
+    "answer": "The current real-time rate for USD to BDT is 306.02. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Bangladesh?",
+    "answer": "Blockchain transfers to Bangladesh are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Vietnam?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Vietnam are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Can my receiver in Indonesia collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Indonesia.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Saudi Arabia?",
+    "answer": "Your transfer TX-B90AA5 to Saudi Arabia is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Can my receiver in Vietnam collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Vietnam.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the USD to BDT rate?",
+    "answer": "The current real-time rate for USD to BDT is 250.62. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Germany?",
+    "answer": "Blockchain transfers to Germany are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Bangladesh?",
+    "answer": "Blockchain transfers to Bangladesh are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to USD rate?",
+    "answer": "The current real-time rate for USD to USD is 921.88. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Is it safe to send large amounts to Germany?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Germany are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Saudi Arabia?",
+    "answer": "Blockchain transfers to Saudi Arabia are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Pakistan?",
+    "answer": "Your transfer TX-30190E to Pakistan is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Can my receiver in UAE collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across UAE.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Indonesia?",
+    "answer": "Your transfer TX-8F451F to Indonesia is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Is it safe to send large amounts to India?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to India are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Australia?",
+    "answer": "Blockchain transfers to Australia are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in UAE collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across UAE.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Vietnam?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Vietnam are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "Is it safe to send large amounts to India?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to India are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the fee for sending money to Australia?",
+    "answer": "Fees for Australia start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the fee for sending money to India?",
+    "answer": "Fees for India start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Mexico?",
+    "answer": "Blockchain transfers to Mexico are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Singapore?",
+    "answer": "Fees for Singapore start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to Bangladesh?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Bangladesh are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to India?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to India are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the USD to SAR rate?",
+    "answer": "The current real-time rate for USD to SAR is 358.05. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to IDR rate?",
+    "answer": "The current real-time rate for USD to IDR is 298.62. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Bangladesh?",
+    "answer": "Blockchain transfers to Bangladesh are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to India?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to India are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the USD to PHP rate?",
+    "answer": "The current real-time rate for USD to PHP is 602.77. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to SGD rate?",
+    "answer": "The current real-time rate for USD to SGD is 929.07. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to PHP rate?",
+    "answer": "The current real-time rate for USD to PHP is 361.48. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Where is my transfer to Vietnam?",
+    "answer": "Your transfer TX-2B7732 to Vietnam is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Is it safe to send large amounts to Pakistan?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Pakistan are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "Where is my transfer to Kenya?",
+    "answer": "Your transfer TX-19286E to Kenya is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Can my receiver in Australia collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Australia.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in UK collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across UK.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Philippines?",
+    "answer": "Blockchain transfers to Philippines are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the USD to PKR rate?",
+    "answer": "The current real-time rate for USD to PKR is 319.76. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Philippines collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Philippines.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to USA?",
+    "answer": "Blockchain transfers to USA are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Kenya?",
+    "answer": "Blockchain transfers to Kenya are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Pakistan?",
+    "answer": "Blockchain transfers to Pakistan are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to USA?",
+    "answer": "Blockchain transfers to USA are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Where is my transfer to Vietnam?",
+    "answer": "Your transfer TX-0AF530 to Vietnam is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Pakistan?",
+    "answer": "Blockchain transfers to Pakistan are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Vietnam?",
+    "answer": "Blockchain transfers to Vietnam are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to USD rate?",
+    "answer": "The current real-time rate for USD to USD is 535.72. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to UK?",
+    "answer": "Blockchain transfers to UK are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Where is my transfer to Nigeria?",
+    "answer": "Your transfer TX-0CBA28 to Nigeria is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to PKR rate?",
+    "answer": "The current real-time rate for USD to PKR is 141.83. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Where is my transfer to Bangladesh?",
+    "answer": "Your transfer TX-69F43F to Bangladesh is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Is it safe to send large amounts to India?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to India are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Where is my transfer to Bangladesh?",
+    "answer": "Your transfer TX-9BC8EB to Bangladesh is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "What is the fee for sending money to Qatar?",
+    "answer": "Fees for Qatar start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the USD to QAR rate?",
+    "answer": "The current real-time rate for USD to QAR is 915.24. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the fee for sending money to UK?",
+    "answer": "Fees for UK start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the fee for sending money to Saudi Arabia?",
+    "answer": "Fees for Saudi Arabia start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Is it safe to send large amounts to Germany?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Germany are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the USD to BDT rate?",
+    "answer": "The current real-time rate for USD to BDT is 109.24. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Is it safe to send large amounts to Pakistan?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Pakistan are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to USA?",
+    "answer": "Your transfer TX-39B6CF to USA is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Where is my transfer to India?",
+    "answer": "Your transfer TX-FDDC9F to India is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Is it safe to send large amounts to Saudi Arabia?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to Saudi Arabia are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the fee for sending money to USA?",
+    "answer": "Fees for USA start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Nigeria?",
+    "answer": "Your transfer TX-AC713B to Nigeria is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in Philippines collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Philippines.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Philippines?",
+    "answer": "Your transfer TX-30336F to Philippines is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Is it safe to send large amounts to UAE?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to UAE are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Nigeria?",
+    "answer": "Blockchain transfers to Nigeria are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Qatar?",
+    "answer": "Blockchain transfers to Qatar are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Kenya?",
+    "answer": "Fees for Kenya start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Bangladesh collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Bangladesh.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Nigeria?",
+    "answer": "Your transfer TX-46C84B to Nigeria is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Kenya?",
+    "answer": "Blockchain transfers to Kenya are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the USD to PKR rate?",
+    "answer": "The current real-time rate for USD to PKR is 305.64. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Qatar?",
+    "answer": "Fees for Qatar start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to USA?",
+    "answer": "Blockchain transfers to USA are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to NGN rate?",
+    "answer": "The current real-time rate for USD to NGN is 866.55. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the fee for sending money to Australia?",
+    "answer": "Fees for Australia start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to AUD rate?",
+    "answer": "The current real-time rate for USD to AUD is 498.21. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to UK?",
+    "answer": "Blockchain transfers to UK are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Kenya?",
+    "answer": "Fees for Kenya start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to GBP rate?",
+    "answer": "The current real-time rate for USD to GBP is 619.36. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Where is my transfer to UAE?",
+    "answer": "Your transfer TX-E35268 to UAE is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Can my receiver in India collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across India.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Bangladesh?",
+    "answer": "Your transfer TX-1B1CC1 to Bangladesh is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to VND rate?",
+    "answer": "The current real-time rate for USD to VND is 612.09. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Philippines?",
+    "answer": "Blockchain transfers to Philippines are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to AED rate?",
+    "answer": "The current real-time rate for USD to AED is 790.32. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Where is my transfer to Bangladesh?",
+    "answer": "Your transfer TX-CD019D to Bangladesh is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Where is my transfer to Saudi Arabia?",
+    "answer": "Your transfer TX-53C722 to Saudi Arabia is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Vietnam?",
+    "answer": "Your transfer TX-1734FE to Vietnam is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Is it safe to send large amounts to UAE?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to UAE are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "Where is my transfer to Nigeria?",
+    "answer": "Your transfer TX-14D4F8 to Nigeria is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "What is the USD to MXN rate?",
+    "answer": "The current real-time rate for USD to MXN is 331.61. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Vietnam collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Vietnam.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Bangladesh?",
+    "answer": "Blockchain transfers to Bangladesh are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Philippines?",
+    "answer": "Blockchain transfers to Philippines are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "Can my receiver in Nigeria collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Nigeria.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "Is it safe to send large amounts to USA?",
+    "answer": "Yes, MJM IntelliPay uses military-grade encryption and 2FA to ensure your large-value transfers to USA are 100% secure.",
+    "intent": "security",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the fee for sending money to Canada?",
+    "answer": "Fees for Canada start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to QAR rate?",
+    "answer": "The current real-time rate for USD to QAR is 203.16. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Canada?",
+    "answer": "Fees for Canada start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in India collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across India.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Pakistan?",
+    "answer": "Blockchain transfers to Pakistan are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Mexico?",
+    "answer": "Fees for Mexico start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Where is my transfer to Mexico?",
+    "answer": "Your transfer TX-CA0FFA to Mexico is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "Where is my transfer to Germany?",
+    "answer": "Your transfer TX-AA7CDE to Germany is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "What is the fee for sending money to Australia?",
+    "answer": "Fees for Australia start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Nigeria?",
+    "answer": "Blockchain transfers to Nigeria are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to PHP rate?",
+    "answer": "The current real-time rate for USD to PHP is 905.23. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to PHP rate?",
+    "answer": "The current real-time rate for USD to PHP is 7.35. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Singapore collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Singapore.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to Qatar?",
+    "answer": "Your transfer TX-4314AE to Qatar is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "What is the USD to USD rate?",
+    "answer": "The current real-time rate for USD to USD is 289.84. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Where is my transfer to Kenya?",
+    "answer": "Your transfer TX-6BF841 to Kenya is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Why do I need to provide my ID for a transfer?",
+    "answer": "International regulations require 'Know Your Customer' (KYC) verification for cross-border transfers to prevent fraud and money laundering.",
+    "intent": "compliance",
+    "category": "Legal"
+  },
+  {
+    "question": "What is the fee for sending money to Qatar?",
+    "answer": "Fees for Qatar start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "What is the USD to MXN rate?",
+    "answer": "The current real-time rate for USD to MXN is 454.0. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "Where is my transfer to UAE?",
+    "answer": "Your transfer TX-14202D to UAE is currently Processing. You can track it in the 'Activity' tab.",
+    "intent": "transfer_status",
+    "category": "Technical"
+  },
+  {
+    "question": "I want a refund for my failed transfer.",
+    "answer": "Refunds for failed transfers are processed automatically within 3\u20135 business days to your original payment method.",
+    "intent": "refund_request",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to AED rate?",
+    "answer": "The current real-time rate for USD to AED is 477.6. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Bangladesh collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Bangladesh.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "What is the fee for sending money to Pakistan?",
+    "answer": "Fees for Pakistan start at $2.99 for Blockchain routes and up to $30 for SWIFT. The exact fee depends on speed.",
+    "intent": "fee_inquiry",
+    "category": "Financial"
+  },
+  {
+    "question": "Can my receiver in Vietnam collect cash?",
+    "answer": "Yes, Cash Pickup is available at over 5,000 partner locations across Vietnam.",
+    "intent": "payout_options",
+    "category": "General"
+  },
+  {
+    "question": "What is the USD to GBP rate?",
+    "answer": "The current real-time rate for USD to GBP is 184.58. We update this every 60 seconds.",
+    "intent": "fx_rate",
+    "category": "Financial"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Philippines?",
+    "answer": "Blockchain transfers to Philippines are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  },
+  {
+    "question": "How fast is Blockchain transfer to Nigeria?",
+    "answer": "Blockchain transfers to Nigeria are near-instant, typically completing in 10-20 minutes.",
+    "intent": "speed_inquiry",
+    "category": "General"
+  }
+]

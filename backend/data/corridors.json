@@ -1,0 +1,4254 @@
+[
+  {
+    "sender_country": "Singapore",
+    "receiver_country": "Saudi Arabia",
+    "corridor_volume_usd": 36499398830,
+    "average_transfer_amount": 1245,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 12.2,
+        "transfer_time_minutes": 1308,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.99,
+        "transfer_time_minutes": 4,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.81
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "Germany",
+    "corridor_volume_usd": 9301400849,
+    "average_transfer_amount": 1110,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.94,
+        "transfer_time_minutes": 19,
+        "reliability_score": 0.82,
+        "liquidity_score": 0.76
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 39.5,
+        "transfer_time_minutes": 3736,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.78
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 8.6,
+        "transfer_time_minutes": 602,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.75
+      }
+    ]
+  },
+  {
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Nigeria",
+    "corridor_volume_usd": 19447370217,
+    "average_transfer_amount": 735,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.05,
+        "transfer_time_minutes": 28,
+        "reliability_score": 0.81,
+        "liquidity_score": 0.88
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 18.75,
+        "transfer_time_minutes": 2304,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.77
+      }
+    ]
+  },
+  {
+    "sender_country": "Vietnam",
+    "receiver_country": "Qatar",
+    "corridor_volume_usd": 31775620768,
+    "average_transfer_amount": 712,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 10.5,
+        "transfer_time_minutes": 1214,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.65,
+        "transfer_time_minutes": 12,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.08,
+        "transfer_time_minutes": 124,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.94
+      }
+    ]
+  },
+  {
+    "sender_country": "Pakistan",
+    "receiver_country": "Bangladesh",
+    "corridor_volume_usd": 30211804295,
+    "average_transfer_amount": 404,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 21.13,
+        "transfer_time_minutes": 4076,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 12.79,
+        "transfer_time_minutes": 152,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.75
+      }
+    ]
+  },
+  {
+    "sender_country": "Germany",
+    "receiver_country": "Pakistan",
+    "corridor_volume_usd": 91522377913,
+    "average_transfer_amount": 226,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.55,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 13.61,
+        "transfer_time_minutes": 718,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.97
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.03,
+        "transfer_time_minutes": 6,
+        "reliability_score": 0.83,
+        "liquidity_score": 0.85
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 31.25,
+        "transfer_time_minutes": 3179,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.75
+      }
+    ]
+  },
+  {
+    "sender_country": "Singapore",
+    "receiver_country": "UAE",
+    "corridor_volume_usd": 39160866695,
+    "average_transfer_amount": 1442,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.74,
+        "transfer_time_minutes": 44,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 32.96,
+        "transfer_time_minutes": 4161,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 15.37,
+        "transfer_time_minutes": 251,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.83
+      }
+    ]
+  },
+  {
+    "sender_country": "Canada",
+    "receiver_country": "Vietnam",
+    "corridor_volume_usd": 68346163819,
+    "average_transfer_amount": 402,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.03,
+        "transfer_time_minutes": 12,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.88
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.82,
+        "transfer_time_minutes": 48,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 19.09,
+        "transfer_time_minutes": 445,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.94
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 33.71,
+        "transfer_time_minutes": 3900,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.71
+      }
+    ]
+  },
+  {
+    "sender_country": "Vietnam",
+    "receiver_country": "Australia",
+    "corridor_volume_usd": 54959162295,
+    "average_transfer_amount": 522,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.46,
+        "transfer_time_minutes": 8,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 14.47,
+        "transfer_time_minutes": 348,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.71
+      }
+    ]
+  },
+  {
+    "sender_country": "Australia",
+    "receiver_country": "UAE",
+    "corridor_volume_usd": 53136697244,
+    "average_transfer_amount": 1176,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 30.0,
+        "transfer_time_minutes": 2865,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 12.21,
+        "transfer_time_minutes": 1145,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.44,
+        "transfer_time_minutes": 25,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.78
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 10.21,
+        "transfer_time_minutes": 91,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.92
+      }
+    ]
+  },
+  {
+    "sender_country": "Nigeria",
+    "receiver_country": "UAE",
+    "corridor_volume_usd": 55352004725,
+    "average_transfer_amount": 646,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 25.37,
+        "transfer_time_minutes": 3537,
+        "reliability_score": 0.99,
+        "liquidity_score": 0.81
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.83,
+        "transfer_time_minutes": 546,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.32,
+        "transfer_time_minutes": 17,
+        "reliability_score": 0.82,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 8.74,
+        "transfer_time_minutes": 13,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.83
+      }
+    ]
+  },
+  {
+    "sender_country": "UAE",
+    "receiver_country": "India",
+    "corridor_volume_usd": 55799011801,
+    "average_transfer_amount": 1233,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 15.47,
+        "transfer_time_minutes": 1224,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.93
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.64,
+        "transfer_time_minutes": 171,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.77
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.24,
+        "transfer_time_minutes": 17,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.92
+      }
+    ]
+  },
+  {
+    "sender_country": "Singapore",
+    "receiver_country": "Qatar",
+    "corridor_volume_usd": 41567226402,
+    "average_transfer_amount": 569,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 13.25,
+        "transfer_time_minutes": 194,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.77
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.97,
+        "transfer_time_minutes": 11,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.07,
+        "transfer_time_minutes": 18,
+        "reliability_score": 0.82,
+        "liquidity_score": 0.72
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "Saudi Arabia",
+    "corridor_volume_usd": 47333522390,
+    "average_transfer_amount": 921,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 9.14,
+        "transfer_time_minutes": 58,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 17.75,
+        "transfer_time_minutes": 472,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.99
+      }
+    ]
+  },
+  {
+    "sender_country": "Kenya",
+    "receiver_country": "India",
+    "corridor_volume_usd": 42145304480,
+    "average_transfer_amount": 440,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.11,
+        "transfer_time_minutes": 688,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 43.83,
+        "transfer_time_minutes": 3388,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.9
+      }
+    ]
+  },
+  {
+    "sender_country": "Vietnam",
+    "receiver_country": "India",
+    "corridor_volume_usd": 89035637922,
+    "average_transfer_amount": 235,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 8.76,
+        "transfer_time_minutes": 140,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.94
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 18.39,
+        "transfer_time_minutes": 1135,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.49,
+        "transfer_time_minutes": 25,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.73
+      }
+    ]
+  },
+  {
+    "sender_country": "Qatar",
+    "receiver_country": "UAE",
+    "corridor_volume_usd": 80194033825,
+    "average_transfer_amount": 1480,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 28.51,
+        "transfer_time_minutes": 2918,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.03,
+        "transfer_time_minutes": 44,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.86
+      }
+    ]
+  },
+  {
+    "sender_country": "Bangladesh",
+    "receiver_country": "Kenya",
+    "corridor_volume_usd": 53996127963,
+    "average_transfer_amount": 814,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 15.87,
+        "transfer_time_minutes": 82,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 10.5,
+        "transfer_time_minutes": 164,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.8
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.26,
+        "transfer_time_minutes": 3,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.71
+      }
+    ]
+  },
+  {
+    "sender_country": "Qatar",
+    "receiver_country": "Canada",
+    "corridor_volume_usd": 43193844006,
+    "average_transfer_amount": 1195,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 38.82,
+        "transfer_time_minutes": 2705,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.79,
+        "transfer_time_minutes": 26,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.83
+      }
+    ]
+  },
+  {
+    "sender_country": "Pakistan",
+    "receiver_country": "Saudi Arabia",
+    "corridor_volume_usd": 58494596453,
+    "average_transfer_amount": 1158,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 14.74,
+        "transfer_time_minutes": 1202,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 39.8,
+        "transfer_time_minutes": 2358,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.79
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "Nigeria",
+    "corridor_volume_usd": 76693917911,
+    "average_transfer_amount": 473,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 11.21,
+        "transfer_time_minutes": 717,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 9.42,
+        "transfer_time_minutes": 166,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.71
+      }
+    ]
+  },
+  {
+    "sender_country": "UAE",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 86889791895,
+    "average_transfer_amount": 417,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 8.24,
+        "transfer_time_minutes": 195,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.85
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 4.76,
+        "transfer_time_minutes": 16,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.91,
+        "transfer_time_minutes": 11,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.89
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "Germany",
+    "corridor_volume_usd": 57299375379,
+    "average_transfer_amount": 1084,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 6.84,
+        "transfer_time_minutes": 122,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.58,
+        "transfer_time_minutes": 8,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.97
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.67,
+        "transfer_time_minutes": 36,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.77
+      }
+    ]
+  },
+  {
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "UAE",
+    "corridor_volume_usd": 44655060683,
+    "average_transfer_amount": 1412,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 36.49,
+        "transfer_time_minutes": 3914,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.86
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 12.34,
+        "transfer_time_minutes": 667,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.7
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.79,
+        "transfer_time_minutes": 2,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.94
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.73,
+        "transfer_time_minutes": 28,
+        "reliability_score": 0.84,
+        "liquidity_score": 0.93
+      }
+    ]
+  },
+  {
+    "sender_country": "Kenya",
+    "receiver_country": "Nigeria",
+    "corridor_volume_usd": 8301799837,
+    "average_transfer_amount": 254,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.72,
+        "transfer_time_minutes": 52,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.77
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 22.45,
+        "transfer_time_minutes": 3278,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.78
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.18,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 16.64,
+        "transfer_time_minutes": 355,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.91
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "Bangladesh",
+    "corridor_volume_usd": 17290873078,
+    "average_transfer_amount": 245,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 12.71,
+        "transfer_time_minutes": 37,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.8
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 15.67,
+        "transfer_time_minutes": 1064,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.88
+      }
+    ]
+  },
+  {
+    "sender_country": "Nigeria",
+    "receiver_country": "Germany",
+    "corridor_volume_usd": 53666658579,
+    "average_transfer_amount": 1084,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 7.36,
+        "transfer_time_minutes": 127,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.98
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 30.25,
+        "transfer_time_minutes": 1613,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.95
+      }
+    ]
+  },
+  {
+    "sender_country": "Singapore",
+    "receiver_country": "Kenya",
+    "corridor_volume_usd": 10899983745,
+    "average_transfer_amount": 1088,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 9.7,
+        "transfer_time_minutes": 34,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.64,
+        "transfer_time_minutes": 14,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.89
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 8.52,
+        "transfer_time_minutes": 30,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 16.47,
+        "transfer_time_minutes": 912,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.85
+      }
+    ]
+  },
+  {
+    "sender_country": "Qatar",
+    "receiver_country": "Germany",
+    "corridor_volume_usd": 80159270553,
+    "average_transfer_amount": 773,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 8.22,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.97
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.6,
+        "transfer_time_minutes": 20,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.78
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 31.4,
+        "transfer_time_minutes": 1852,
+        "reliability_score": 0.99,
+        "liquidity_score": 0.9
+      }
+    ]
+  },
+  {
+    "sender_country": "Germany",
+    "receiver_country": "UK",
+    "corridor_volume_usd": 84428178531,
+    "average_transfer_amount": 1111,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.6,
+        "transfer_time_minutes": 24,
+        "reliability_score": 0.83,
+        "liquidity_score": 0.79
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 29.06,
+        "transfer_time_minutes": 2943,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.94
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.82,
+        "transfer_time_minutes": 11,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.93,
+        "transfer_time_minutes": 1221,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.89
+      }
+    ]
+  },
+  {
+    "sender_country": "Indonesia",
+    "receiver_country": "Nigeria",
+    "corridor_volume_usd": 21186549500,
+    "average_transfer_amount": 335,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 12.27,
+        "transfer_time_minutes": 581,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 25.11,
+        "transfer_time_minutes": 3405,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.66,
+        "transfer_time_minutes": 15,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.88
+      }
+    ]
+  },
+  {
+    "sender_country": "Singapore",
+    "receiver_country": "Nigeria",
+    "corridor_volume_usd": 71593358258,
+    "average_transfer_amount": 332,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 13.77,
+        "transfer_time_minutes": 28,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.81
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.4,
+        "transfer_time_minutes": 28,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.85
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.82,
+        "transfer_time_minutes": 18,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.75
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 29410193087,
+    "average_transfer_amount": 591,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.45,
+        "transfer_time_minutes": 12,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 11.98,
+        "transfer_time_minutes": 174,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 13.04,
+        "transfer_time_minutes": 564,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.98
+      }
+    ]
+  },
+  {
+    "sender_country": "Germany",
+    "receiver_country": "India",
+    "corridor_volume_usd": 47897184952,
+    "average_transfer_amount": 188,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.14,
+        "transfer_time_minutes": 20,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 19.54,
+        "transfer_time_minutes": 2295,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 7.74,
+        "transfer_time_minutes": 108,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.97
+      }
+    ]
+  },
+  {
+    "sender_country": "Kenya",
+    "receiver_country": "Indonesia",
+    "corridor_volume_usd": 2092368741,
+    "average_transfer_amount": 1012,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 12.11,
+        "transfer_time_minutes": 147,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.94
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 16.45,
+        "transfer_time_minutes": 629,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.93
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.09,
+        "transfer_time_minutes": 23,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 24.46,
+        "transfer_time_minutes": 1744,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.72
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "Mexico",
+    "corridor_volume_usd": 87175702836,
+    "average_transfer_amount": 196,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 11.01,
+        "transfer_time_minutes": 1081,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 12.66,
+        "transfer_time_minutes": 133,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.97
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.33,
+        "transfer_time_minutes": 19,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.79
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "Australia",
+    "corridor_volume_usd": 77565783694,
+    "average_transfer_amount": 573,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.73,
+        "transfer_time_minutes": 229,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 8.64,
+        "transfer_time_minutes": 28,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 18.61,
+        "transfer_time_minutes": 929,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.95
+      }
+    ]
+  },
+  {
+    "sender_country": "India",
+    "receiver_country": "Bangladesh",
+    "corridor_volume_usd": 81937901638,
+    "average_transfer_amount": 951,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 40.22,
+        "transfer_time_minutes": 3347,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.65,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.83,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.0,
+        "transfer_time_minutes": 50,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.93
+      }
+    ]
+  },
+  {
+    "sender_country": "India",
+    "receiver_country": "Germany",
+    "corridor_volume_usd": 53992805558,
+    "average_transfer_amount": 434,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.05,
+        "transfer_time_minutes": 7,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.76
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 30.77,
+        "transfer_time_minutes": 4231,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.82
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 7.11,
+        "transfer_time_minutes": 63,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.65,
+        "transfer_time_minutes": 11,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.89
+      }
+    ]
+  },
+  {
+    "sender_country": "Vietnam",
+    "receiver_country": "Indonesia",
+    "corridor_volume_usd": 7488104507,
+    "average_transfer_amount": 650,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 11.47,
+        "transfer_time_minutes": 142,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.57,
+        "transfer_time_minutes": 33,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.76
+      }
+    ]
+  },
+  {
+    "sender_country": "Bangladesh",
+    "receiver_country": "Qatar",
+    "corridor_volume_usd": 14305884368,
+    "average_transfer_amount": 1215,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.87,
+        "transfer_time_minutes": 5,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.88
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 12.67,
+        "transfer_time_minutes": 1357,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.85
+      }
+    ]
+  },
+  {
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 88196893869,
+    "average_transfer_amount": 858,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.72,
+        "transfer_time_minutes": 49,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.8
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 18.18,
+        "transfer_time_minutes": 1326,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.75
+      }
+    ]
+  },
+  {
+    "sender_country": "UAE",
+    "receiver_country": "Qatar",
+    "corridor_volume_usd": 4585292161,
+    "average_transfer_amount": 381,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 22.33,
+        "transfer_time_minutes": 4174,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.96
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.94,
+        "transfer_time_minutes": 45,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.86
+      }
+    ]
+  },
+  {
+    "sender_country": "UAE",
+    "receiver_country": "Pakistan",
+    "corridor_volume_usd": 78160727542,
+    "average_transfer_amount": 1293,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 4.98,
+        "transfer_time_minutes": 9,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.98
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.48,
+        "transfer_time_minutes": 8,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.89
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "Bangladesh",
+    "corridor_volume_usd": 65524566796,
+    "average_transfer_amount": 1435,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 6.39,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.78
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.38,
+        "transfer_time_minutes": 56,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 19.8,
+        "transfer_time_minutes": 1220,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.91
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 27230516291,
+    "average_transfer_amount": 1009,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.98,
+        "transfer_time_minutes": 21,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.98
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 6.2,
+        "transfer_time_minutes": 217,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.88
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 16.74,
+        "transfer_time_minutes": 244,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 26.33,
+        "transfer_time_minutes": 1952,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.83
+      }
+    ]
+  },
+  {
+    "sender_country": "USA",
+    "receiver_country": "Canada",
+    "corridor_volume_usd": 13950131487,
+    "average_transfer_amount": 1225,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.59,
+        "transfer_time_minutes": 55,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.99
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.65,
+        "transfer_time_minutes": 26,
+        "reliability_score": 0.82,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 7.17,
+        "transfer_time_minutes": 66,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.7
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 10.96,
+        "transfer_time_minutes": 291,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.98
+      }
+    ]
+  },
+  {
+    "sender_country": "Canada",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 28434544528,
+    "average_transfer_amount": 1014,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.41,
+        "transfer_time_minutes": 29,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 20.7,
+        "transfer_time_minutes": 3682,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.77
+      }
+    ]
+  },
+  {
+    "sender_country": "Indonesia",
+    "receiver_country": "Pakistan",
+    "corridor_volume_usd": 42588929818,
+    "average_transfer_amount": 1260,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.49,
+        "transfer_time_minutes": 5,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 10.43,
+        "transfer_time_minutes": 55,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.85
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 20.04,
+        "transfer_time_minutes": 2979,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.05,
+        "transfer_time_minutes": 17,
+        "reliability_score": 0.84,
+        "liquidity_score": 0.98
+      }
+    ]
+  },
+  {
+    "sender_country": "Australia",
+    "receiver_country": "Vietnam",
+    "corridor_volume_usd": 67173803852,
+    "average_transfer_amount": 748,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 24.91,
+        "transfer_time_minutes": 3217,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.84
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.45,
+        "transfer_time_minutes": 29,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.81
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.9,
+        "transfer_time_minutes": 9,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.98
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "Philippines",
+    "corridor_volume_usd": 29269823148,
+    "average_transfer_amount": 1123,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.45,
+        "transfer_time_minutes": 11,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.99
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.32,
+        "transfer_time_minutes": 157,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 36.91,
+        "transfer_time_minutes": 4054,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.99
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.68,
+        "transfer_time_minutes": 50,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.73
+      }
+    ]
+  },
+  {
+    "sender_country": "Kenya",
+    "receiver_country": "Mexico",
+    "corridor_volume_usd": 52846007152,
+    "average_transfer_amount": 613,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 15.38,
+        "transfer_time_minutes": 912,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.78
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.09,
+        "transfer_time_minutes": 21,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 29.7,
+        "transfer_time_minutes": 3655,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.81
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.94,
+        "transfer_time_minutes": 4,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.86
+      }
+    ]
+  },
+  {
+    "sender_country": "Pakistan",
+    "receiver_country": "India",
+    "corridor_volume_usd": 74639037921,
+    "average_transfer_amount": 672,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.89,
+        "transfer_time_minutes": 25,
+        "reliability_score": 0.83,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 38.2,
+        "transfer_time_minutes": 2551,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.95
+      }
+    ]
+  },
+  {
+    "sender_country": "Pakistan",
+    "receiver_country": "Vietnam",
+    "corridor_volume_usd": 90659225715,
+    "average_transfer_amount": 568,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.36,
+        "transfer_time_minutes": 19,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 24.88,
+        "transfer_time_minutes": 2321,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.84
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "Qatar",
+    "corridor_volume_usd": 849006497,
+    "average_transfer_amount": 186,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 10.63,
+        "transfer_time_minutes": 1295,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.76
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.34,
+        "transfer_time_minutes": 33,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.99
+      }
+    ]
+  },
+  {
+    "sender_country": "Qatar",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 65012375810,
+    "average_transfer_amount": 620,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.1,
+        "transfer_time_minutes": 16,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.78
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 27.27,
+        "transfer_time_minutes": 3096,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.76
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "Canada",
+    "corridor_volume_usd": 38143663535,
+    "average_transfer_amount": 1063,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 8.79,
+        "transfer_time_minutes": 1230,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.86
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.7,
+        "transfer_time_minutes": 23,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.81
+      }
+    ]
+  },
+  {
+    "sender_country": "Pakistan",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 2305934240,
+    "average_transfer_amount": 290,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 4.39,
+        "transfer_time_minutes": 17,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.96
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 8.46,
+        "transfer_time_minutes": 145,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 29.26,
+        "transfer_time_minutes": 3360,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.88
+      }
+    ]
+  },
+  {
+    "sender_country": "Australia",
+    "receiver_country": "Canada",
+    "corridor_volume_usd": 64582866282,
+    "average_transfer_amount": 994,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 27.37,
+        "transfer_time_minutes": 1897,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.85
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.76,
+        "transfer_time_minutes": 21,
+        "reliability_score": 0.84,
+        "liquidity_score": 0.81
+      }
+    ]
+  },
+  {
+    "sender_country": "Nigeria",
+    "receiver_country": "Vietnam",
+    "corridor_volume_usd": 30181368282,
+    "average_transfer_amount": 1011,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 17.27,
+        "transfer_time_minutes": 656,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.82
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 43.73,
+        "transfer_time_minutes": 3170,
+        "reliability_score": 0.99,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.79,
+        "transfer_time_minutes": 167,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.75,
+        "transfer_time_minutes": 7,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.95
+      }
+    ]
+  },
+  {
+    "sender_country": "Australia",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 16090211825,
+    "average_transfer_amount": 789,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.83,
+        "transfer_time_minutes": 148,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 39.95,
+        "transfer_time_minutes": 2705,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.79
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "Vietnam",
+    "corridor_volume_usd": 36333956443,
+    "average_transfer_amount": 398,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 9.84,
+        "transfer_time_minutes": 67,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.82
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 13.91,
+        "transfer_time_minutes": 933,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.8
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 37.01,
+        "transfer_time_minutes": 3904,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.01,
+        "transfer_time_minutes": 28,
+        "reliability_score": 0.81,
+        "liquidity_score": 0.77
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "Qatar",
+    "corridor_volume_usd": 53888614221,
+    "average_transfer_amount": 1289,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.73,
+        "transfer_time_minutes": 5,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.8
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 9.24,
+        "transfer_time_minutes": 96,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.93
+      }
+    ]
+  },
+  {
+    "sender_country": "Canada",
+    "receiver_country": "UK",
+    "corridor_volume_usd": 21341788043,
+    "average_transfer_amount": 478,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.07,
+        "transfer_time_minutes": 7,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.33,
+        "transfer_time_minutes": 59,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.95
+      }
+    ]
+  },
+  {
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Canada",
+    "corridor_volume_usd": 71102306866,
+    "average_transfer_amount": 342,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.85,
+        "transfer_time_minutes": 47,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.03,
+        "transfer_time_minutes": 10,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.85
+      }
+    ]
+  },
+  {
+    "sender_country": "Vietnam",
+    "receiver_country": "Kenya",
+    "corridor_volume_usd": 8068218160,
+    "average_transfer_amount": 1243,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.58,
+        "transfer_time_minutes": 1268,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.46,
+        "transfer_time_minutes": 10,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.73
+      }
+    ]
+  },
+  {
+    "sender_country": "Nigeria",
+    "receiver_country": "Philippines",
+    "corridor_volume_usd": 18284415203,
+    "average_transfer_amount": 205,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 14.11,
+        "transfer_time_minutes": 28,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 25.32,
+        "transfer_time_minutes": 2120,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.79
+      }
+    ]
+  },
+  {
+    "sender_country": "Kenya",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 85746044784,
+    "average_transfer_amount": 720,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 39.78,
+        "transfer_time_minutes": 3414,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.53,
+        "transfer_time_minutes": 18,
+        "reliability_score": 0.84,
+        "liquidity_score": 0.93
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 13.68,
+        "transfer_time_minutes": 201,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.97
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "Pakistan",
+    "corridor_volume_usd": 64898115001,
+    "average_transfer_amount": 1383,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.07,
+        "transfer_time_minutes": 24,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.81
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 16.68,
+        "transfer_time_minutes": 970,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.79
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "Kenya",
+    "corridor_volume_usd": 39811390555,
+    "average_transfer_amount": 1029,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 11.29,
+        "transfer_time_minutes": 161,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.85,
+        "transfer_time_minutes": 7,
+        "reliability_score": 0.83,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 17.12,
+        "transfer_time_minutes": 719,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.79
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 4.4,
+        "transfer_time_minutes": 51,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.76
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 46657237111,
+    "average_transfer_amount": 274,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.08,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 36.49,
+        "transfer_time_minutes": 3295,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.99
+      }
+    ]
+  },
+  {
+    "sender_country": "Singapore",
+    "receiver_country": "Canada",
+    "corridor_volume_usd": 63933362379,
+    "average_transfer_amount": 368,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.0,
+        "transfer_time_minutes": 10,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 14.02,
+        "transfer_time_minutes": 101,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.76
+      }
+    ]
+  },
+  {
+    "sender_country": "Qatar",
+    "receiver_country": "Kenya",
+    "corridor_volume_usd": 8789356446,
+    "average_transfer_amount": 1491,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 44.44,
+        "transfer_time_minutes": 2520,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.94
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.21,
+        "transfer_time_minutes": 24,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.82
+      }
+    ]
+  },
+  {
+    "sender_country": "Vietnam",
+    "receiver_country": "Pakistan",
+    "corridor_volume_usd": 56548052145,
+    "average_transfer_amount": 147,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 33.98,
+        "transfer_time_minutes": 3464,
+        "reliability_score": 0.99,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.8,
+        "transfer_time_minutes": 10,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.83
+      }
+    ]
+  },
+  {
+    "sender_country": "Indonesia",
+    "receiver_country": "Australia",
+    "corridor_volume_usd": 86975375568,
+    "average_transfer_amount": 1034,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 12.09,
+        "transfer_time_minutes": 69,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.58,
+        "transfer_time_minutes": 33,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 29.46,
+        "transfer_time_minutes": 2240,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.8
+      }
+    ]
+  },
+  {
+    "sender_country": "Indonesia",
+    "receiver_country": "Qatar",
+    "corridor_volume_usd": 10332323500,
+    "average_transfer_amount": 708,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 12.57,
+        "transfer_time_minutes": 155,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.85
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 30.56,
+        "transfer_time_minutes": 2623,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.84
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 4.92,
+        "transfer_time_minutes": 8,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.88
+      }
+    ]
+  },
+  {
+    "sender_country": "Vietnam",
+    "receiver_country": "Saudi Arabia",
+    "corridor_volume_usd": 24730220235,
+    "average_transfer_amount": 135,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.57,
+        "transfer_time_minutes": 19,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.89
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 13.85,
+        "transfer_time_minutes": 141,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.81
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.83,
+        "transfer_time_minutes": 6,
+        "reliability_score": 0.84,
+        "liquidity_score": 0.87
+      }
+    ]
+  },
+  {
+    "sender_country": "Germany",
+    "receiver_country": "Saudi Arabia",
+    "corridor_volume_usd": 9399877672,
+    "average_transfer_amount": 1202,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.07,
+        "transfer_time_minutes": 903,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 22.07,
+        "transfer_time_minutes": 4125,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.71
+      }
+    ]
+  },
+  {
+    "sender_country": "Qatar",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 83893022458,
+    "average_transfer_amount": 1113,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.56,
+        "transfer_time_minutes": 15,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 11.97,
+        "transfer_time_minutes": 121,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.84
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.41,
+        "transfer_time_minutes": 24,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.73
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "Saudi Arabia",
+    "corridor_volume_usd": 64142807266,
+    "average_transfer_amount": 600,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 13.34,
+        "transfer_time_minutes": 203,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.31,
+        "transfer_time_minutes": 948,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.99
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.01,
+        "transfer_time_minutes": 18,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.89
+      }
+    ]
+  },
+  {
+    "sender_country": "Germany",
+    "receiver_country": "Mexico",
+    "corridor_volume_usd": 60506473931,
+    "average_transfer_amount": 170,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 13.92,
+        "transfer_time_minutes": 570,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.88
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 28.06,
+        "transfer_time_minutes": 4025,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.78,
+        "transfer_time_minutes": 36,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.85
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 12.31,
+        "transfer_time_minutes": 220,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.76
+      }
+    ]
+  },
+  {
+    "sender_country": "Qatar",
+    "receiver_country": "India",
+    "corridor_volume_usd": 41303596338,
+    "average_transfer_amount": 519,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 41.23,
+        "transfer_time_minutes": 3307,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 11.76,
+        "transfer_time_minutes": 151,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 8.85,
+        "transfer_time_minutes": 845,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.75
+      }
+    ]
+  },
+  {
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Kenya",
+    "corridor_volume_usd": 72809434991,
+    "average_transfer_amount": 453,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 16.89,
+        "transfer_time_minutes": 1576,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.81,
+        "transfer_time_minutes": 12,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.91
+      }
+    ]
+  },
+  {
+    "sender_country": "Kenya",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 31015955641,
+    "average_transfer_amount": 685,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.45,
+        "transfer_time_minutes": 21,
+        "reliability_score": 0.81,
+        "liquidity_score": 0.78
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 22.12,
+        "transfer_time_minutes": 4268,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 19.78,
+        "transfer_time_minutes": 327,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.76
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 11.56,
+        "transfer_time_minutes": 145,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.73
+      }
+    ]
+  },
+  {
+    "sender_country": "Germany",
+    "receiver_country": "UAE",
+    "corridor_volume_usd": 64859225839,
+    "average_transfer_amount": 753,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 24.34,
+        "transfer_time_minutes": 3304,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 13.38,
+        "transfer_time_minutes": 1213,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.7
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.09,
+        "transfer_time_minutes": 15,
+        "reliability_score": 0.82,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.3,
+        "transfer_time_minutes": 6,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.85
+      }
+    ]
+  },
+  {
+    "sender_country": "Nigeria",
+    "receiver_country": "Kenya",
+    "corridor_volume_usd": 21765361489,
+    "average_transfer_amount": 265,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 6.35,
+        "transfer_time_minutes": 65,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.89
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 4.33,
+        "transfer_time_minutes": 38,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.93
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.3,
+        "transfer_time_minutes": 12,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.89
+      }
+    ]
+  },
+  {
+    "sender_country": "India",
+    "receiver_country": "Saudi Arabia",
+    "corridor_volume_usd": 56058362208,
+    "average_transfer_amount": 323,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.34,
+        "transfer_time_minutes": 617,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.36,
+        "transfer_time_minutes": 25,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 11.14,
+        "transfer_time_minutes": 124,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.82,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.79
+      }
+    ]
+  },
+  {
+    "sender_country": "USA",
+    "receiver_country": "Nigeria",
+    "corridor_volume_usd": 58894540839,
+    "average_transfer_amount": 995,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.27,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 7.16,
+        "transfer_time_minutes": 119,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.89
+      }
+    ]
+  },
+  {
+    "sender_country": "USA",
+    "receiver_country": "UK",
+    "corridor_volume_usd": 11154403052,
+    "average_transfer_amount": 387,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.46,
+        "transfer_time_minutes": 24,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.79
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 11.85,
+        "transfer_time_minutes": 170,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.9
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 34.29,
+        "transfer_time_minutes": 3876,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.92
+      }
+    ]
+  },
+  {
+    "sender_country": "Nigeria",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 6847755704,
+    "average_transfer_amount": 498,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 42.31,
+        "transfer_time_minutes": 1563,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.92,
+        "transfer_time_minutes": 41,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.83
+      }
+    ]
+  },
+  {
+    "sender_country": "Canada",
+    "receiver_country": "Germany",
+    "corridor_volume_usd": 3582647350,
+    "average_transfer_amount": 1470,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.34,
+        "transfer_time_minutes": 615,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.8
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 7.7,
+        "transfer_time_minutes": 236,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.71
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "India",
+    "corridor_volume_usd": 55183949471,
+    "average_transfer_amount": 1137,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.53,
+        "transfer_time_minutes": 24,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 10.07,
+        "transfer_time_minutes": 120,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.98
+      }
+    ]
+  },
+  {
+    "sender_country": "Indonesia",
+    "receiver_country": "Germany",
+    "corridor_volume_usd": 71038127853,
+    "average_transfer_amount": 1070,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 19.25,
+        "transfer_time_minutes": 1579,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 15.64,
+        "transfer_time_minutes": 1307,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.96
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.92,
+        "transfer_time_minutes": 18,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.89
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.17,
+        "transfer_time_minutes": 50,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.85
+      }
+    ]
+  },
+  {
+    "sender_country": "Australia",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 87686729772,
+    "average_transfer_amount": 840,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.54,
+        "transfer_time_minutes": 9,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.98
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 7.9,
+        "transfer_time_minutes": 107,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.77
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 17.09,
+        "transfer_time_minutes": 971,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.76
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.55,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.82,
+        "liquidity_score": 0.78
+      }
+    ]
+  },
+  {
+    "sender_country": "USA",
+    "receiver_country": "Indonesia",
+    "corridor_volume_usd": 37440463501,
+    "average_transfer_amount": 1430,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.22,
+        "transfer_time_minutes": 21,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.9
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 10.64,
+        "transfer_time_minutes": 24,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.96
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.76,
+        "transfer_time_minutes": 335,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.9
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.32,
+        "transfer_time_minutes": 12,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.86
+      }
+    ]
+  },
+  {
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Germany",
+    "corridor_volume_usd": 75796286954,
+    "average_transfer_amount": 412,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 13.96,
+        "transfer_time_minutes": 33,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.77
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 16.14,
+        "transfer_time_minutes": 1005,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.78
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "Bangladesh",
+    "corridor_volume_usd": 39214376721,
+    "average_transfer_amount": 277,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 28.21,
+        "transfer_time_minutes": 3493,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.81,
+        "transfer_time_minutes": 16,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 10.69,
+        "transfer_time_minutes": 426,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.3,
+        "transfer_time_minutes": 22,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.82
+      }
+    ]
+  },
+  {
+    "sender_country": "Canada",
+    "receiver_country": "Qatar",
+    "corridor_volume_usd": 61455267887,
+    "average_transfer_amount": 857,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 15.82,
+        "transfer_time_minutes": 2198,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.36,
+        "transfer_time_minutes": 3,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.88
+      }
+    ]
+  },
+  {
+    "sender_country": "Pakistan",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 77044996798,
+    "average_transfer_amount": 876,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 15.95,
+        "transfer_time_minutes": 1280,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 8.18,
+        "transfer_time_minutes": 102,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.8
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.74,
+        "transfer_time_minutes": 25,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.94
+      }
+    ]
+  },
+  {
+    "sender_country": "Australia",
+    "receiver_country": "Nigeria",
+    "corridor_volume_usd": 89931966644,
+    "average_transfer_amount": 203,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 32.1,
+        "transfer_time_minutes": 2984,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 14.76,
+        "transfer_time_minutes": 1046,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.96
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 87778169689,
+    "average_transfer_amount": 1105,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.75,
+        "transfer_time_minutes": 53,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 34.44,
+        "transfer_time_minutes": 4266,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.72
+      }
+    ]
+  },
+  {
+    "sender_country": "Australia",
+    "receiver_country": "Pakistan",
+    "corridor_volume_usd": 33489204022,
+    "average_transfer_amount": 785,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.76,
+        "transfer_time_minutes": 14,
+        "reliability_score": 0.81,
+        "liquidity_score": 0.8
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 8.06,
+        "transfer_time_minutes": 67,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.85
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 18.57,
+        "transfer_time_minutes": 391,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 43.26,
+        "transfer_time_minutes": 1668,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.75
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "Kenya",
+    "corridor_volume_usd": 41760578002,
+    "average_transfer_amount": 1202,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 28.67,
+        "transfer_time_minutes": 2516,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 8.18,
+        "transfer_time_minutes": 2,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.81
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 6.54,
+        "transfer_time_minutes": 138,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.88
+      }
+    ]
+  },
+  {
+    "sender_country": "Kenya",
+    "receiver_country": "Canada",
+    "corridor_volume_usd": 56267338939,
+    "average_transfer_amount": 931,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 18.67,
+        "transfer_time_minutes": 328,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.86
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.95,
+        "transfer_time_minutes": 34,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 14.3,
+        "transfer_time_minutes": 11,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.18,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.81
+      }
+    ]
+  },
+  {
+    "sender_country": "UAE",
+    "receiver_country": "Australia",
+    "corridor_volume_usd": 85678891808,
+    "average_transfer_amount": 493,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 12.37,
+        "transfer_time_minutes": 970,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.98
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.03,
+        "transfer_time_minutes": 13,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 16.57,
+        "transfer_time_minutes": 4168,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.52,
+        "transfer_time_minutes": 16,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.75
+      }
+    ]
+  },
+  {
+    "sender_country": "India",
+    "receiver_country": "Vietnam",
+    "corridor_volume_usd": 5902861927,
+    "average_transfer_amount": 1352,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 18.5,
+        "transfer_time_minutes": 495,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.82
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 13.78,
+        "transfer_time_minutes": 200,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.76
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.56,
+        "transfer_time_minutes": 21,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 44.11,
+        "transfer_time_minutes": 3081,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.75
+      }
+    ]
+  },
+  {
+    "sender_country": "Vietnam",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 19374732990,
+    "average_transfer_amount": 875,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.83,
+        "transfer_time_minutes": 454,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.96
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.03,
+        "transfer_time_minutes": 72,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.83
+      }
+    ]
+  },
+  {
+    "sender_country": "Nigeria",
+    "receiver_country": "India",
+    "corridor_volume_usd": 43370149605,
+    "average_transfer_amount": 350,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 4.43,
+        "transfer_time_minutes": 52,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 14.4,
+        "transfer_time_minutes": 1431,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.71
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 80251070399,
+    "average_transfer_amount": 345,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 10.75,
+        "transfer_time_minutes": 603,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.94
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.62,
+        "transfer_time_minutes": 8,
+        "reliability_score": 0.83,
+        "liquidity_score": 0.89
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 4.25,
+        "transfer_time_minutes": 49,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.86
+      }
+    ]
+  },
+  {
+    "sender_country": "Bangladesh",
+    "receiver_country": "Vietnam",
+    "corridor_volume_usd": 45843433783,
+    "average_transfer_amount": 589,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.57,
+        "transfer_time_minutes": 26,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.96
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 13.26,
+        "transfer_time_minutes": 736,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 11.1,
+        "transfer_time_minutes": 201,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.97
+      }
+    ]
+  },
+  {
+    "sender_country": "Germany",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 59494125400,
+    "average_transfer_amount": 929,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 14.34,
+        "transfer_time_minutes": 348,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.9
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 42.78,
+        "transfer_time_minutes": 1575,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.01,
+        "transfer_time_minutes": 11,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.9
+      }
+    ]
+  },
+  {
+    "sender_country": "Indonesia",
+    "receiver_country": "UK",
+    "corridor_volume_usd": 54145838072,
+    "average_transfer_amount": 424,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 24.75,
+        "transfer_time_minutes": 3022,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.89
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 7.48,
+        "transfer_time_minutes": 93,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.99
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "Kenya",
+    "corridor_volume_usd": 35357156032,
+    "average_transfer_amount": 404,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 13.04,
+        "transfer_time_minutes": 1362,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.98
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 23.55,
+        "transfer_time_minutes": 1617,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.7
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 10.82,
+        "transfer_time_minutes": 17,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.79
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.92,
+        "transfer_time_minutes": 16,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.78
+      }
+    ]
+  },
+  {
+    "sender_country": "UAE",
+    "receiver_country": "Canada",
+    "corridor_volume_usd": 57542286496,
+    "average_transfer_amount": 686,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 13.3,
+        "transfer_time_minutes": 212,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.86
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 15.99,
+        "transfer_time_minutes": 838,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.81
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.11,
+        "transfer_time_minutes": 18,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.84
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "Australia",
+    "corridor_volume_usd": 68763668428,
+    "average_transfer_amount": 941,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 28.85,
+        "transfer_time_minutes": 3293,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.04,
+        "transfer_time_minutes": 43,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 8.08,
+        "transfer_time_minutes": 132,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.8
+      }
+    ]
+  },
+  {
+    "sender_country": "USA",
+    "receiver_country": "India",
+    "corridor_volume_usd": 74424620780,
+    "average_transfer_amount": 429,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.26,
+        "transfer_time_minutes": 25,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.77
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 15.77,
+        "transfer_time_minutes": 2292,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 3.65,
+        "transfer_time_minutes": 40,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.7
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 8.86,
+        "transfer_time_minutes": 71,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.7
+      }
+    ]
+  },
+  {
+    "sender_country": "UAE",
+    "receiver_country": "Philippines",
+    "corridor_volume_usd": 51253833706,
+    "average_transfer_amount": 1261,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 12.4,
+        "transfer_time_minutes": 805,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.8
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.54,
+        "transfer_time_minutes": 40,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.82
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 32.29,
+        "transfer_time_minutes": 2461,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.96
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.51,
+        "transfer_time_minutes": 26,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.73
+      }
+    ]
+  },
+  {
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Pakistan",
+    "corridor_volume_usd": 38300701116,
+    "average_transfer_amount": 1140,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 12.57,
+        "transfer_time_minutes": 156,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 17.27,
+        "transfer_time_minutes": 1088,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 28.83,
+        "transfer_time_minutes": 2345,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.88
+      }
+    ]
+  },
+  {
+    "sender_country": "Pakistan",
+    "receiver_country": "Indonesia",
+    "corridor_volume_usd": 87622272624,
+    "average_transfer_amount": 1088,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 17.13,
+        "transfer_time_minutes": 758,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.87
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 32.63,
+        "transfer_time_minutes": 3252,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.78
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.96,
+        "transfer_time_minutes": 20,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.83
+      }
+    ]
+  },
+  {
+    "sender_country": "Indonesia",
+    "receiver_country": "UAE",
+    "corridor_volume_usd": 37234995735,
+    "average_transfer_amount": 738,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.64,
+        "transfer_time_minutes": 21,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 9.03,
+        "transfer_time_minutes": 120,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.96
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 16.54,
+        "transfer_time_minutes": 1253,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 18.76,
+        "transfer_time_minutes": 2671,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.91
+      }
+    ]
+  },
+  {
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "UK",
+    "corridor_volume_usd": 20245049225,
+    "average_transfer_amount": 1279,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.74,
+        "transfer_time_minutes": 11,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.06,
+        "transfer_time_minutes": 20,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.71
+      }
+    ]
+  },
+  {
+    "sender_country": "Indonesia",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 72957106625,
+    "average_transfer_amount": 503,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 24.92,
+        "transfer_time_minutes": 4233,
+        "reliability_score": 0.99,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.1,
+        "transfer_time_minutes": 10,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.77
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.3,
+        "transfer_time_minutes": 519,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.9
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "Mexico",
+    "corridor_volume_usd": 63950290482,
+    "average_transfer_amount": 193,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.44,
+        "transfer_time_minutes": 28,
+        "reliability_score": 0.81,
+        "liquidity_score": 0.84
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.96,
+        "transfer_time_minutes": 140,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.86
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 8.82,
+        "transfer_time_minutes": 726,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.19,
+        "transfer_time_minutes": 13,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.75
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "USA",
+    "corridor_volume_usd": 54632978138,
+    "average_transfer_amount": 560,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 30.88,
+        "transfer_time_minutes": 2895,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 6.35,
+        "transfer_time_minutes": 224,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.59,
+        "transfer_time_minutes": 25,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.79
+      }
+    ]
+  },
+  {
+    "sender_country": "Mexico",
+    "receiver_country": "Indonesia",
+    "corridor_volume_usd": 46105364063,
+    "average_transfer_amount": 1024,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 8.88,
+        "transfer_time_minutes": 56,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.93
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.83,
+        "transfer_time_minutes": 22,
+        "reliability_score": 0.82,
+        "liquidity_score": 0.76
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 25.16,
+        "transfer_time_minutes": 2899,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 13.98,
+        "transfer_time_minutes": 824,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.82
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "Nigeria",
+    "corridor_volume_usd": 67811977295,
+    "average_transfer_amount": 595,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 13.83,
+        "transfer_time_minutes": 112,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.76
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 24.94,
+        "transfer_time_minutes": 2685,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.84
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.68,
+        "transfer_time_minutes": 17,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.01,
+        "transfer_time_minutes": 17,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.73
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "Vietnam",
+    "corridor_volume_usd": 69201245369,
+    "average_transfer_amount": 805,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.32,
+        "transfer_time_minutes": 29,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.77
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 30.95,
+        "transfer_time_minutes": 1520,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.98
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.46,
+        "transfer_time_minutes": 15,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.93
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 9.97,
+        "transfer_time_minutes": 205,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.76
+      }
+    ]
+  },
+  {
+    "sender_country": "Qatar",
+    "receiver_country": "Mexico",
+    "corridor_volume_usd": 92744006208,
+    "average_transfer_amount": 820,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.74,
+        "transfer_time_minutes": 24,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 16.62,
+        "transfer_time_minutes": 616,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.79
+      }
+    ]
+  },
+  {
+    "sender_country": "Bangladesh",
+    "receiver_country": "UAE",
+    "corridor_volume_usd": 78508240474,
+    "average_transfer_amount": 962,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 31.84,
+        "transfer_time_minutes": 4078,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 8.05,
+        "transfer_time_minutes": 49,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.73
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.79,
+        "transfer_time_minutes": 26,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.82
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 19.34,
+        "transfer_time_minutes": 1237,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.81
+      }
+    ]
+  },
+  {
+    "sender_country": "Vietnam",
+    "receiver_country": "UAE",
+    "corridor_volume_usd": 88820294598,
+    "average_transfer_amount": 167,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 17.56,
+        "transfer_time_minutes": 1449,
+        "reliability_score": 0.99,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.07,
+        "transfer_time_minutes": 703,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 8.21,
+        "transfer_time_minutes": 26,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 6.85,
+        "transfer_time_minutes": 156,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.86
+      }
+    ]
+  },
+  {
+    "sender_country": "India",
+    "receiver_country": "Indonesia",
+    "corridor_volume_usd": 19096055127,
+    "average_transfer_amount": 1436,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 32.98,
+        "transfer_time_minutes": 3315,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.37,
+        "transfer_time_minutes": 1,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.92
+      }
+    ]
+  },
+  {
+    "sender_country": "Saudi Arabia",
+    "receiver_country": "Qatar",
+    "corridor_volume_usd": 32028917402,
+    "average_transfer_amount": 796,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 19.8,
+        "transfer_time_minutes": 623,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 4.54,
+        "transfer_time_minutes": 15,
+        "reliability_score": 0.82,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 44.27,
+        "transfer_time_minutes": 2042,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.92
+      }
+    ]
+  },
+  {
+    "sender_country": "UAE",
+    "receiver_country": "Nigeria",
+    "corridor_volume_usd": 27601296326,
+    "average_transfer_amount": 1097,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 24.06,
+        "transfer_time_minutes": 3414,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.98
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 18.62,
+        "transfer_time_minutes": 1397,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 8.55,
+        "transfer_time_minutes": 16,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.76
+      }
+    ]
+  },
+  {
+    "sender_country": "Bangladesh",
+    "receiver_country": "Philippines",
+    "corridor_volume_usd": 84943016191,
+    "average_transfer_amount": 810,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 12.91,
+        "transfer_time_minutes": 67,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.93
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.54,
+        "transfer_time_minutes": 38,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.98
+      }
+    ]
+  },
+  {
+    "sender_country": "Indonesia",
+    "receiver_country": "Mexico",
+    "corridor_volume_usd": 88879894337,
+    "average_transfer_amount": 1192,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.15,
+        "transfer_time_minutes": 8,
+        "reliability_score": 0.89,
+        "liquidity_score": 0.97
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 19.43,
+        "transfer_time_minutes": 841,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.94
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 14.02,
+        "transfer_time_minutes": 186,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.81
+      }
+    ]
+  },
+  {
+    "sender_country": "Nigeria",
+    "receiver_country": "Singapore",
+    "corridor_volume_usd": 63100862661,
+    "average_transfer_amount": 818,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 43.18,
+        "transfer_time_minutes": 2471,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.72
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 16.63,
+        "transfer_time_minutes": 171,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.96
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.05,
+        "transfer_time_minutes": 28,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.96
+      }
+    ]
+  },
+  {
+    "sender_country": "Canada",
+    "receiver_country": "Pakistan",
+    "corridor_volume_usd": 34274195047,
+    "average_transfer_amount": 676,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 23.76,
+        "transfer_time_minutes": 3177,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.71
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 7.08,
+        "transfer_time_minutes": 47,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.64,
+        "transfer_time_minutes": 6,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.97
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 12.77,
+        "transfer_time_minutes": 1408,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.95
+      }
+    ]
+  },
+  {
+    "sender_country": "Canada",
+    "receiver_country": "Indonesia",
+    "corridor_volume_usd": 21492592001,
+    "average_transfer_amount": 466,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 23.61,
+        "transfer_time_minutes": 2190,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.89
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 9.58,
+        "transfer_time_minutes": 639,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.86
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.09,
+        "transfer_time_minutes": 51,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.7
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.26,
+        "transfer_time_minutes": 29,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.8
+      }
+    ]
+  },
+  {
+    "sender_country": "Philippines",
+    "receiver_country": "Canada",
+    "corridor_volume_usd": 48164149012,
+    "average_transfer_amount": 263,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 9.18,
+        "transfer_time_minutes": 46,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.77
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.95,
+        "transfer_time_minutes": 21,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.86
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 9.96,
+        "transfer_time_minutes": 107,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 21.42,
+        "transfer_time_minutes": 1538,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.82
+      }
+    ]
+  },
+  {
+    "sender_country": "Qatar",
+    "receiver_country": "Pakistan",
+    "corridor_volume_usd": 14075978742,
+    "average_transfer_amount": 866,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 6.46,
+        "transfer_time_minutes": 15,
+        "reliability_score": 0.85,
+        "liquidity_score": 0.99
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.56,
+        "transfer_time_minutes": 23,
+        "reliability_score": 0.86,
+        "liquidity_score": 0.85
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 12.39,
+        "transfer_time_minutes": 21,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.79
+      }
+    ]
+  },
+  {
+    "sender_country": "Nigeria",
+    "receiver_country": "Bangladesh",
+    "corridor_volume_usd": 26452542596,
+    "average_transfer_amount": 652,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.15,
+        "transfer_time_minutes": 27,
+        "reliability_score": 0.84,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 11.84,
+        "transfer_time_minutes": 135,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.86
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 39.53,
+        "transfer_time_minutes": 3614,
+        "reliability_score": 0.99,
+        "liquidity_score": 0.95
+      }
+    ]
+  },
+  {
+    "sender_country": "Qatar",
+    "receiver_country": "Vietnam",
+    "corridor_volume_usd": 57171193947,
+    "average_transfer_amount": 109,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 31.8,
+        "transfer_time_minutes": 3229,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 18.94,
+        "transfer_time_minutes": 1173,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.74
+      }
+    ]
+  },
+  {
+    "sender_country": "Australia",
+    "receiver_country": "Mexico",
+    "corridor_volume_usd": 86227866888,
+    "average_transfer_amount": 545,
+    "routes": [
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 28.61,
+        "transfer_time_minutes": 3982,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.78
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.43,
+        "transfer_time_minutes": 8,
+        "reliability_score": 0.83,
+        "liquidity_score": 0.76
+      }
+    ]
+  },
+  {
+    "sender_country": "Pakistan",
+    "receiver_country": "Australia",
+    "corridor_volume_usd": 15347155070,
+    "average_transfer_amount": 1331,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.43,
+        "transfer_time_minutes": 16,
+        "reliability_score": 0.81,
+        "liquidity_score": 0.77
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 6.37,
+        "transfer_time_minutes": 29,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.83
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 11.76,
+        "transfer_time_minutes": 1282,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.91
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 18.08,
+        "transfer_time_minutes": 2506,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.71
+      }
+    ]
+  },
+  {
+    "sender_country": "UAE",
+    "receiver_country": "Bangladesh",
+    "corridor_volume_usd": 68367500571,
+    "average_transfer_amount": 110,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 2.25,
+        "transfer_time_minutes": 16,
+        "reliability_score": 0.81,
+        "liquidity_score": 0.93
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 14.52,
+        "transfer_time_minutes": 872,
+        "reliability_score": 0.9,
+        "liquidity_score": 0.93
+      }
+    ]
+  },
+  {
+    "sender_country": "USA",
+    "receiver_country": "Australia",
+    "corridor_volume_usd": 58854618233,
+    "average_transfer_amount": 196,
+    "routes": [
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 5.65,
+        "transfer_time_minutes": 37,
+        "reliability_score": 0.88,
+        "liquidity_score": 0.92
+      },
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 12.5,
+        "transfer_time_minutes": 309,
+        "reliability_score": 0.94,
+        "liquidity_score": 0.75
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 15.3,
+        "transfer_time_minutes": 3887,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.89
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "Nigeria",
+    "corridor_volume_usd": 39570619784,
+    "average_transfer_amount": 513,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.24,
+        "transfer_time_minutes": 13,
+        "reliability_score": 0.84,
+        "liquidity_score": 0.7
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 18.84,
+        "transfer_time_minutes": 2303,
+        "reliability_score": 0.98,
+        "liquidity_score": 0.98
+      }
+    ]
+  },
+  {
+    "sender_country": "USA",
+    "receiver_country": "Kenya",
+    "corridor_volume_usd": 792798789,
+    "average_transfer_amount": 345,
+    "routes": [
+      {
+        "route_type": "LocalBank",
+        "transfer_fee_usd": 13.64,
+        "transfer_time_minutes": 416,
+        "reliability_score": 0.95,
+        "liquidity_score": 0.93
+      },
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 5.28,
+        "transfer_time_minutes": 98,
+        "reliability_score": 0.96,
+        "liquidity_score": 0.98
+      }
+    ]
+  },
+  {
+    "sender_country": "UK",
+    "receiver_country": "UAE",
+    "corridor_volume_usd": 77193669259,
+    "average_transfer_amount": 526,
+    "routes": [
+      {
+        "route_type": "FintechRail",
+        "transfer_fee_usd": 8.3,
+        "transfer_time_minutes": 77,
+        "reliability_score": 0.92,
+        "liquidity_score": 0.74
+      },
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 1.1,
+        "transfer_time_minutes": 17,
+        "reliability_score": 0.91,
+        "liquidity_score": 0.91
+      }
+    ]
+  },
+  {
+    "sender_country": "Singapore",
+    "receiver_country": "UK",
+    "corridor_volume_usd": 18127223302,
+    "average_transfer_amount": 662,
+    "routes": [
+      {
+        "route_type": "Blockchain",
+        "transfer_fee_usd": 3.97,
+        "transfer_time_minutes": 7,
+        "reliability_score": 0.93,
+        "liquidity_score": 0.81
+      },
+      {
+        "route_type": "MobileMoney",
+        "transfer_fee_usd": 8.68,
+        "transfer_time_minutes": 32,
+        "reliability_score": 0.87,
+        "liquidity_score": 0.95
+      },
+      {
+        "route_type": "SWIFT",
+        "transfer_fee_usd": 41.17,
+        "transfer_time_minutes": 4201,
+        "reliability_score": 0.97,
+        "liquidity_score": 0.77
+      }
+    ]
+  }
+]

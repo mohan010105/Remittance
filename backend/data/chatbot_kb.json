@@ -1,0 +1,18 @@
+[
+  {
+    "question": "How long does a transfer take?",
+    "answer": "Most transfers complete within 5\u201310 minutes depending on the payment route."
+  },
+  {
+    "question": "Why did my payment fail?",
+    "answer": "Payments may fail due to insufficient balance, incorrect card details, or network errors."
+  },
+  {
+    "question": "How do I cancel a transfer?",
+    "answer": "Transfers can be cancelled before processing begins. Contact support if you need urgent help."
+  },
+  {
+    "question": "What countries are supported?",
+    "answer": "We support India, USA, UAE, UK, Canada, and many European countries."
+  }
+]

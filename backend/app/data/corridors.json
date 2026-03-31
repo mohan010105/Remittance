@@ -1,0 +1,58 @@
+{
+  "UAE": {
+    "India": [
+      {
+        "route_type": "SWIFT",
+        "fee": 5.0,
+        "transfer_time": 35,
+        "reliability": 0.93
+      },
+      {
+        "route_type": "Blockchain",
+        "fee": 1.2,
+        "transfer_time": 12,
+        "reliability": 0.84
+      },
+      {
+        "route_type": "Mobile Money",
+        "fee": 2.6,
+        "transfer_time": 18,
+        "reliability": 0.89
+      },
+      {
+        "route_type": "Bank Transfer",
+        "fee": 4.2,
+        "transfer_time": 50,
+        "reliability": 0.91
+      }
+    ]
+  },
+  "United States": {
+    "Mexico": [
+      {
+        "route_type": "SWIFT",
+        "fee": 7.0,
+        "transfer_time": 40,
+        "reliability": 0.90
+      },
+      {
+        "route_type": "Blockchain",
+        "fee": 1.4,
+        "transfer_time": 15,
+        "reliability": 0.82
+      },
+      {
+        "route_type": "Mobile Money",
+        "fee": 3.5,
+        "transfer_time": 20,
+        "reliability": 0.86
+      },
+      {
+        "route_type": "Bank Transfer",
+        "fee": 4.8,
+        "transfer_time": 55,
+        "reliability": 0.88
+      }
+    ]
+  }
+}

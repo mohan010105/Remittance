@@ -1,0 +1,22 @@
+[
+  {
+    "user_id": "default",
+    "wallet_balance": 5000.0,
+    "currency": "INR"
+  },
+  {
+    "user_id": "demo_sender",
+    "wallet_balance": 10000.0,
+    "currency": "INR"
+  },
+  {
+    "user_id": "user_123",
+    "wallet_balance": 5000.0,
+    "currency": "INR"
+  },
+  {
+    "user_id": "ba6c4afe-3701-4f1f-b2dc-ff2a2d12d777",
+    "wallet_balance": 5000.0,
+    "currency": "INR"
+  }
+]
